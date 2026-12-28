@@ -31,6 +31,10 @@ def check(cond, name, detail=""):
 
 
 def main():
+    try:
+        sys.stdout.reconfigure(encoding="utf-8")
+    except Exception:
+        pass
     data = router_core.load_map()
     all_names = {e["name"] for e in data["skills"]}
     for lang, words in data.get("languages", {}).items():

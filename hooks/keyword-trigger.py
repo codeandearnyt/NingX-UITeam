@@ -37,6 +37,10 @@ def read_prompt() -> str:
 
 
 def main() -> int:
+    try:
+        sys.stdout.reconfigure(encoding="utf-8")
+    except Exception:
+        pass
     prompt = read_prompt()
     if not prompt.strip():
         return 0

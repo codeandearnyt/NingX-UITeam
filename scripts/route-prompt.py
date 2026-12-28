@@ -19,6 +19,10 @@ import router_core  # noqa: E402
 
 
 def main(argv=None) -> int:
+    try:
+        sys.stdout.reconfigure(encoding="utf-8")
+    except Exception:
+        pass
     p = argparse.ArgumentParser(description="Route a prompt to NingX-UITeam skills (full + all-skill digests).")
     p.add_argument("prompt", nargs="*", help="Prompt text; omit to read stdin")
     p.add_argument("--json", action="store_true", help="Print JSON route")
