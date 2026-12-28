@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/codeandearnyt/NingX-UITeam/main/assets/readme/masthead.svg" alt="NingX-UITeam — senior UI/UX design team. Works with Claude Code, Codex, OpenCode, Cursor, Copilot, Windsurf, Antigravity and more on Windows, macOS and Linux." width="100%" />
+<img src="assets/readme/masthead.svg" alt="NingX-UITeam — senior UI/UX design team. Works with Claude Code, Codex, OpenCode, Cursor, Copilot, Windsurf, Antigravity and more on Windows, macOS and Linux." width="100%" />
 
-<img src="https://raw.githubusercontent.com/codeandearnyt/NingX-UITeam/main/assets/readme/typing.svg" alt="32 UI skills, 12 roles, one guard" width="100%" />
+<img src="assets/readme/typing.svg" alt="32 UI skills, 12 roles, one guard" width="100%" />
 
 <br />
 
@@ -14,7 +14,7 @@
 
 <br />
 
-<img src="https://raw.githubusercontent.com/codeandearnyt/NingX-UITeam/main/assets/readme/divider.svg" alt="" width="100%" />
+<img src="assets/readme/divider.svg" alt="" width="100%" />
 
 </div>
 
@@ -24,7 +24,7 @@
 <tr>
 <td width="260" align="center" valign="middle">
 
-<img src="https://raw.githubusercontent.com/codeandearnyt/NingX-UITeam/main/assets/readme/author.svg" alt="Nitin Sharma" width="230" />
+<img src="assets/readme/author.svg" alt="Nitin Sharma" width="230" />
 
 **Nitin Sharma**
 <sub>Developer & maintainer</sub>
@@ -47,7 +47,7 @@ The point is not to describe good web work. **The point is to make a model produ
 </table>
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/codeandearnyt/NingX-UITeam/main/assets/readme/divider.svg" alt="" width="100%" />
+<img src="assets/readme/divider.svg" alt="" width="100%" />
 </div>
 
 ## Watch the reel
@@ -55,7 +55,7 @@ The point is not to describe good web work. **The point is to make a model produ
 <div align="center">
 
 <a href="assets/readme/reel-loop.gif">
-<img src="https://raw.githubusercontent.com/codeandearnyt/NingX-UITeam/main/assets/readme/reel-loop.gif" alt="NingX-UITeam — the reel, playing" width="100%" />
+<img src="assets/readme/reel-loop.gif" alt="NingX-UITeam — the reel, playing" width="100%" />
 </a>
 
 **The reel, playing.** Install, the 32 UI skills, the twelve roles, the ten rules, the gate, and one command — rendered from the same animation engine as the engineering team repo.<br>
@@ -64,7 +64,7 @@ The point is not to describe good web work. **The point is to make a model produ
 </div>
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/codeandearnyt/NingX-UITeam/main/assets/readme/divider.svg" alt="" width="100%" />
+<img src="assets/readme/divider.svg" alt="" width="100%" />
 </div>
 
 ## Contents
@@ -74,7 +74,7 @@ The point is not to describe good web work. **The point is to make a model produ
 | [Watch the reel](#watch-the-reel)<br>[The 30-second version](#the-30-second-version)<br>[The problem this solves](#the-problem-this-solves)<br>[What is inside](#what-is-inside)<br>[The ten non-negotiables](#the-ten-non-negotiables) | [Install](#install)<br>[Desktop app](#desktop-app)<br>[Use](#use)<br>[The mixing rule](#the-mixing-rule) | [The anti-slop gate](#the-anti-slop-gate)<br>[The guard](#the-guard)<br>[The precedence order](#the-precedence-order)<br>[Works with](#works-with) |
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/codeandearnyt/NingX-UITeam/main/assets/readme/divider.svg" alt="" width="100%" />
+<img src="assets/readme/divider.svg" alt="" width="100%" />
 </div>
 
 ## The 30-second version
@@ -97,7 +97,7 @@ claude plugin install ningx-uiteam@ningx-ui
 Not on Claude Code? [Paste `AGENTS.md` instead.](#works-with)
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/codeandearnyt/NingX-UITeam/main/assets/readme/divider.svg" alt="" width="100%" />
+<img src="assets/readme/divider.svg" alt="" width="100%" />
 </div>
 
 ## The problem this solves
@@ -129,7 +129,7 @@ Here is the same request run twice.
 | **"Done"** | *"Looks good to me"* | `LCP 1.2s · CLS 0.00 · INP 60ms · hard gates PASS` |
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/codeandearnyt/NingX-UITeam/main/assets/readme/divider.svg" alt="" width="100%" />
+<img src="assets/readme/divider.svg" alt="" width="100%" />
 </div>
 
 ## What is inside
@@ -210,7 +210,7 @@ scripts/                   install-harnesses.py · verify.py · build-adapters.p
 ```
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/codeandearnyt/NingX-UITeam/main/assets/readme/divider.svg" alt="" width="100%" />
+<img src="assets/readme/divider.svg" alt="" width="100%" />
 </div>
 
 ## The ten non-negotiables
@@ -229,7 +229,7 @@ Enforced by the guard where mechanically possible, by review where not.
 10. **No "done" without a check.** Evidence, not adjectives.
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/codeandearnyt/NingX-UITeam/main/assets/readme/divider.svg" alt="" width="100%" />
+<img src="assets/readme/divider.svg" alt="" width="100%" />
 </div>
 
 ## Install
@@ -250,7 +250,7 @@ Codex, OpenCode, Cursor, Copilot, Windsurf, Antigravity, Qoder, or any harness t
 The short version: paste `AGENTS.md` and `rules/keyword-triggers.md` into the system prompt, and paste the matched `skills/<name>/SKILL.md` when its keyword appears in the prompt. Or run `python scripts/install-harnesses.py --harness all --scope global` to wire every detected harness. See [`docs/install.md`](docs/install.md) and [`docs/harnesses.md`](docs/harnesses.md).
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/codeandearnyt/NingX-UITeam/main/assets/readme/divider.svg" alt="" width="100%" />
+<img src="assets/readme/divider.svg" alt="" width="100%" />
 </div>
 
 ## Desktop app
@@ -258,7 +258,7 @@ The short version: paste `AGENTS.md` and `rules/keyword-triggers.md` into the sy
 If you would rather click than type. One Aqua window, the same on Windows, macOS, and Linux.
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/codeandearnyt/NingX-UITeam/main/assets/readme/desktop.png" alt="NingX-UITeam Installer — Aqua interface" width="720" />
+<img src="assets/readme/desktop.png" alt="NingX-UITeam Installer — Aqua interface" width="720" />
 </div>
 
 Four buttons — **Install**, **Update**, **Reinstall**, **Uninstall**. It clones this repo into `~/.ningx-uiteam-desktop`, copies all 32 skills into every detected harness's skill directory, writes the keyword rules into its global instructions, and registers the Claude Code plugin when the CLI is present. Update pulls from GitHub on every press and re-wires every harness.
@@ -275,7 +275,7 @@ Build the installers with `npm run dist:win`, `dist:mac`, or `dist:linux`. CI bu
 **[Download the installer →](https://github.com/codeandearnyt/NingX-UITeam/releases/latest)** — `.exe`, `.dmg` (Intel + Apple Silicon), `.AppImage`, `.deb`.
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/codeandearnyt/NingX-UITeam/main/assets/readme/divider.svg" alt="" width="100%" />
+<img src="assets/readme/divider.svg" alt="" width="100%" />
 </div>
 
 ## Keyword triggers
@@ -295,7 +295,7 @@ build in 60fps with reduced motion
 Claude Code runs `hooks/keyword-trigger.py` on every prompt and injects the matched paths automatically. Every other harness reads the same map from `AGENTS.md` + `rules/keyword-triggers.md`. Full map: [`references/keyword-triggers.md`](references/keyword-triggers.md).
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/codeandearnyt/NingX-UITeam/main/assets/readme/divider.svg" alt="" width="100%" />
+<img src="assets/readme/divider.svg" alt="" width="100%" />
 </div>
 
 ## Use
@@ -342,7 +342,7 @@ Claude Code runs `hooks/keyword-trigger.py` on every prompt and injects the matc
 ```
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/codeandearnyt/NingX-UITeam/main/assets/readme/divider.svg" alt="" width="100%" />
+<img src="assets/readme/divider.svg" alt="" width="100%" />
 </div>
 
 ## The mixing rule
@@ -364,7 +364,7 @@ Two style treatments maximum. One structural, one surface.
 | `Swiss / Minimal` + `Bento` | Two structural systems fighting |
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/codeandearnyt/NingX-UITeam/main/assets/readme/divider.svg" alt="" width="100%" />
+<img src="assets/readme/divider.svg" alt="" width="100%" />
 </div>
 
 ## The anti-slop gate
@@ -382,7 +382,7 @@ The most reliable single detector:
 If yes: do those three things genuinely have equal importance and equal shape? If the answer is not an immediate yes, the row is a default, not a decision.
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/codeandearnyt/NingX-UITeam/main/assets/readme/divider.svg" alt="" width="100%" />
+<img src="assets/readme/divider.svg" alt="" width="100%" />
 </div>
 
 ## The guard
@@ -406,7 +406,7 @@ An internal error in the guard returns `0`. A guard bug must never break a sessi
 The guard profile is controlled by `NINGX_UI_GUARD_PROFILE` (`minimal` / `standard` / `strict`) or the plugin `hook_profile` option. See [`USE.md` §9](USE.md) and [`hooks/README.md`](hooks/README.md).
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/codeandearnyt/NingX-UITeam/main/assets/readme/divider.svg" alt="" width="100%" />
+<img src="assets/readme/divider.svg" alt="" width="100%" />
 </div>
 
 ## The precedence order
@@ -422,14 +422,14 @@ agents/            the role definitions
 A rule never overrides the constitution. A skill never overrides a rule. An agent never overrides a skill.
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/codeandearnyt/NingX-UITeam/main/assets/readme/divider.svg" alt="" width="100%" />
+<img src="assets/readme/divider.svg" alt="" width="100%" />
 </div>
 
 ## Works with
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/codeandearnyt/NingX-UITeam/main/assets/readme/marks.svg" alt="Works with Claude Code, Codex, OpenCode, Cursor, Copilot on Windows, macOS and Linux" width="100%" />
+<img src="assets/readme/marks.svg" alt="Works with Claude Code, Codex, OpenCode, Cursor, Copilot on Windows, macOS and Linux" width="100%" />
 
 </div>
 
@@ -448,7 +448,7 @@ A rule never overrides the constitution. A skill never overrides a rule. An agen
 Three things do not transfer automatically: hooks, slash commands and subagent spawning depend on the harness. Everything else — the constitution, the 32 UI skills, the rules, the agents and the per-skill IDE adapters — is portable text. The installer wires eight harness ids: `claude-code`, `codex`, `opencode`, `cursor`, `copilot`, `windsurf`, `antigravity`, `generic`.
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/codeandearnyt/NingX-UITeam/main/assets/readme/divider.svg" alt="" width="100%" />
+<img src="assets/readme/divider.svg" alt="" width="100%" />
 </div>
 
 ## What this is not
@@ -458,7 +458,7 @@ Three things do not transfer automatically: hooks, slash commands and subagent s
 - Not a replacement for taste. It removes the defaults so the choice is visible; the choice is still yours.
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/codeandearnyt/NingX-UITeam/main/assets/readme/divider.svg" alt="" width="100%" />
+<img src="assets/readme/divider.svg" alt="" width="100%" />
 </div>
 
 ## Contributing
@@ -473,7 +473,7 @@ The repo is opinionated on purpose, so the useful contributions are narrow:
 Read [`AGENTS.md`](AGENTS.md) before opening a pull request — it is the standard the review applies.
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/codeandearnyt/NingX-UITeam/main/assets/readme/divider.svg" alt="" width="100%" />
+<img src="assets/readme/divider.svg" alt="" width="100%" />
 </div>
 
 ## License
@@ -503,7 +503,7 @@ A star is the only signal that tells the next person this was worth the read.
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/codeandearnyt/NingX-UITeam/main/assets/readme/signoff.svg" alt="Made by Nitin Sharma" width="100%" />
+<img src="assets/readme/signoff.svg" alt="Made by Nitin Sharma" width="100%" />
 
 <sub>Built by <a href="https://github.com/codeandearnyt">Nitin Sharma</a> · the animated banners are generated by <a href="assets/readme/generate.mjs"><code>assets/readme/generate.mjs</code></a></sub>
 
