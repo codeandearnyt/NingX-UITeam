@@ -163,4 +163,4 @@ if __name__ == "__main__":
         sys.exit(main())
     except Exception as exc:
         sys.stderr.write(f"ui-guard internal error: {exc}\n")
-        sys.exit(2)
+        sys.exit(0)

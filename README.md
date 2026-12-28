@@ -1,196 +1,510 @@
 <div align="center">
 
-<img src="assets/readme/masthead.svg" alt="NingX-UITeam - a UI/UX design team for AI coding harnesses" width="100%" />
+<img src="https://raw.githubusercontent.com/codeandearnyt/NingX-UITeam/main/assets/readme/masthead.svg" alt="NingX-UITeam — senior UI/UX design team. Works with Claude Code, Codex, OpenCode, Cursor, Copilot, Windsurf, Antigravity and more on Windows, macOS and Linux." width="100%" />
+
+<img src="https://raw.githubusercontent.com/codeandearnyt/NingX-UITeam/main/assets/readme/typing.svg" alt="32 UI skills, 12 roles, one guard" width="100%" />
 
 <br />
 
 [![Version](https://img.shields.io/badge/version-1.0.0-2b7fd4?style=for-the-badge&labelColor=06111c)](CHANGELOG.md)
-[![Skills](https://img.shields.io/badge/skills-32-5aa7e9?style=for-the-badge&labelColor=06111c)](references/skills-index.md)
-[![Roles](https://img.shields.io/badge/roles-12-a9d8f8?style=for-the-badge&labelColor=06111c)](agents)
-[![Harnesses](https://img.shields.io/badge/ides%20%26%20agents-8%2B-1c66b8?style=for-the-badge&labelColor=06111c)](docs/harnesses.md)
-[![License](https://img.shields.io/badge/license-attribution%20%26%20no--rebranding-c02b2b?style=for-the-badge&labelColor=06111c)](LICENSE)
+[![Roles](https://img.shields.io/badge/roles-12-5aa7e9?style=for-the-badge&labelColor=06111c)](agents)
+[![Skills](https://img.shields.io/badge/skills-32-a9d8f8?style=for-the-badge&labelColor=06111c)](references/skills-index.md)
+[![Platforms](https://img.shields.io/badge/win%20·%20macos%20·%20linux-1c66b8?style=for-the-badge&labelColor=06111c)](desktop)
+[![License](https://img.shields.io/badge/license-no--rebranding-c02b2b?style=for-the-badge&labelColor=06111c)](LICENSE)
 
 <br />
 
-**Made by Nitin Sharma**
+<img src="https://raw.githubusercontent.com/codeandearnyt/NingX-UITeam/main/assets/readme/divider.svg" alt="" width="100%" />
 
 </div>
 
 <br />
 
-## A senior UI/UX team for AI coding harnesses
+<table>
+<tr>
+<td width="260" align="center" valign="middle">
 
-NingX-UITeam packages 32 UI/UX, visual, motion, 3D and frontend craft skills for **Claude Code, Codex, OpenCode, Cursor, GitHub Copilot / VS Code, Windsurf, Antigravity / Gemini, Cline, Roo Code** and any agent that reads Markdown.
+<img src="https://raw.githubusercontent.com/codeandearnyt/NingX-UITeam/main/assets/readme/author.svg" alt="Nitin Sharma" width="230" />
 
-It is built in the same repository format as [NingX-EnggTeam](https://github.com/codeandearnyt/NingX-EnggTeam): a constitution, roles, rules, skills, commands, hooks, keyword triggers, a write-time guard and per-IDE adapters. The skills here are the UI team's own; the engineering team's skill content is not reused.
+**Nitin Sharma**
+<sub>Developer & maintainer</sub>
 
-The point is not to describe good design. **The point is to make a model read the brief, name a direction, choose a real token system, build the full state matrix, and prove it passes the accessibility, responsive and performance checks before saying done.**
+[![GitHub](https://img.shields.io/badge/@codeandearnyt-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/codeandearnyt)
 
-- **32 loadable skills** — core UI/UX, visual design, motion/GSAP, Three.js/GLSL and product builders
-- **12 UI roles** — director, typography, color/material, layout, components, motion, WebGL, accessibility, performance, content, QA, review
-- **10 always-loaded rule files** — design quality, anti-slop, type, color, layout, motion, accessibility, performance, security, keyword triggers
-- **7 workflow commands** — pick style, build page, audit UI, design tokens, fix typography, review diff, ship check
-- **3 hooks** — keyword-to-skill routing, session brief, write-time UI guard
-- **Every skill ships 5 IDE adapters** — `AGENTS.md`, `CLAUDE.md`, `.github/copilot-instructions.md`, Cursor `.mdc`, `.windsurfrules`
-- **Cross-platform Python installer** — wires all skills and the instruction block into every supported harness, project-level or global, with uninstall
+</td>
+<td valign="middle">
+
+### A senior UI/UX design team for AI coding harnesses
+
+Twelve UI roles. Thirty-two loadable UI/UX, visual, motion, GSAP, 3D and product-builder skills. Ten always-loaded rule files. Keyword triggers that load the right skill from the prompt's own words. One write-time guard that blocks the mechanical violations before they land on disk. Every skill ships five IDE adapters, and the cross-platform installer wires eight harness targets.
+
+The point is not to describe good web work. **The point is to make a model produce it, and to fail the build when it doesn't.**
+
+**[Read the manual →](USE.md)**
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/codeandearnyt/NingX-UITeam/main/assets/readme/divider.svg" alt="" width="100%" />
+</div>
+
+## Watch the reel
+
+<div align="center">
+
+<a href="assets/readme/reel-loop.gif">
+<img src="https://raw.githubusercontent.com/codeandearnyt/NingX-UITeam/main/assets/readme/reel-loop.gif" alt="NingX-UITeam — the reel, playing" width="100%" />
+</a>
+
+**The reel, playing.** Install, the 32 UI skills, the twelve roles, the ten rules, the gate, and one command — rendered from the same animation engine as the engineering team repo.<br>
+<sub>[poster](assets/readme/reel-poster.png) · [animation source](assets/readme/reel.html)</sub>
+
+</div>
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/codeandearnyt/NingX-UITeam/main/assets/readme/divider.svg" alt="" width="100%" />
+</div>
+
+## Contents
+
+| Understand | Use | Build |
+|:---|:---|:---|
+| [Watch the reel](#watch-the-reel)<br>[The 30-second version](#the-30-second-version)<br>[The problem this solves](#the-problem-this-solves)<br>[What is inside](#what-is-inside)<br>[The ten non-negotiables](#the-ten-non-negotiables) | [Install](#install)<br>[Desktop app](#desktop-app)<br>[Use](#use)<br>[The mixing rule](#the-mixing-rule) | [The anti-slop gate](#the-anti-slop-gate)<br>[The guard](#the-guard)<br>[The precedence order](#the-precedence-order)<br>[Works with](#works-with) |
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/codeandearnyt/NingX-UITeam/main/assets/readme/divider.svg" alt="" width="100%" />
+</div>
+
+## The 30-second version
+
+Three questions, answered before any code exists.
+
+1. **What kind of UI is this?** One structural style direction plus at most one surface treatment from `DESIGN-LAW.md`. Product-led, Editorial, Bento, Layered Dark, Glass, Kinetic, WebGL and more — each with a clear job and a failure mode.
+2. **Which role owns the decision?** One of 12 UI roles. Palette and material belong to `color-material-designer`. Type roles and measure belong to `typography-lead`. Composition belongs to `layout-responsive-engineer`. No role answers outside its remit.
+3. **Did it pass?** Ten hard gates, a 100-point rubric, a WCAG 2.2 AA pass, widths 320–1440, reduced motion, and a write-time guard that exits `2` on the mechanical violations.
+
+A page that cannot answer question one does not get built. That single rule removes most of the convergence.
+
+```bash
+git clone https://github.com/codeandearnyt/NingX-UITeam
+cd NingX-UITeam
+claude plugin marketplace add "$PWD"
+claude plugin install ningx-uiteam@ningx-ui
+```
+
+Not on Claude Code? [Paste `AGENTS.md` instead.](#works-with)
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/codeandearnyt/NingX-UITeam/main/assets/readme/divider.svg" alt="" width="100%" />
+</div>
+
+## The problem this solves
+
+Given no direction, generated interfaces converge. The same dark gradient hero, the same three feature cards, the same Inter at 16px, the same `border-radius: 12px`, the same *"Elevate your workflow."*
+
+That convergence is not a model failure. It is a **direction failure**. Nothing in the prompt said *what kind of page this is*, so the model produced the average of every page it has seen.
+
+This repo fixes it at three layers:
+
+| Layer | Mechanism | When it acts |
+|---|---|---|
+| **Rules** | `AGENTS.md` + `rules/*.md` loaded every session | Before any code is written |
+| **Triggers** | Keyword map in `rules/keyword-triggers.md` + `hooks/keyword-trigger.py` on `UserPromptSubmit` | The moment the prompt lands |
+| **Skills** | `skills/*/SKILL.md` loaded on demand, with per-IDE adapters | While the work is happening |
+| **Guard** | `hooks/ui-guard.py` on `PreToolUse` | At the moment of the write |
+
+Plus twelve UI roles that own specific decisions, and seven commands that run the workflows.
+
+Here is the same request run twice.
+
+| | Without direction | With this repo |
+|---|---|---|
+| **Hero** | Dark gradient, *"Elevate your workflow"* | Product-led composition with one glass surface moment, copy naming the product |
+| **Feature row** | Three identical cards: icon, heading, two lines | Composition chosen by content weight — or no row at all |
+| **Type** | Inter 16px, five ad-hoc sizes | Sora + Manrope, one clamp scale, a 62ch measure |
+| **Color** | One accent, hex literals inside components | Semantic tokens only, contrast measured on every pair |
+| **Motion** | `transition: all .3s`, a fade on every scroll | One motivated moment, reduced-motion tiering, compositor-only |
+| **"Done"** | *"Looks good to me"* | `LCP 1.2s · CLS 0.00 · INP 60ms · hard gates PASS` |
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/codeandearnyt/NingX-UITeam/main/assets/readme/divider.svg" alt="" width="100%" />
+</div>
 
 ## What is inside
 
-```text
-NingX-UITeam/
-├── AGENTS.md                 the constitution - every skill and agent inherits it
-├── DESIGN-LAW.md             style directions, laws and the mixing budget
-├── CLAUDE.md                 Claude Code project adapter
-├── GEMINI.md                 Gemini CLI project adapter
-├── VERSION                   1.0.0
-├── README.md · USE.md        overview · full manual
-├── LICENSE · CHANGELOG.md
-├── .claude-plugin/           Claude plugin + marketplace manifests
-├── .cursor/rules/            Cursor project rule
-├── .github/                  Copilot instructions + CI verification workflow
-├── .windsurfrules            Windsurf project rules
-├── agents/                   12 UI team roles
-├── skills/                   32 UI skills, each with SKILL.md + assets/ide-adapters/
-├── rules/                    10 always-loaded rule files
-├── commands/                 7 UI workflows
-├── hooks/                    hooks.json + keyword-trigger.py + ui-guard.py + session-brief.py
-├── references/               keyword-triggers.json/md, skills-index.md, checklists.md
-├── docs/                     install, harnesses, commands, faq
-├── harnesses/                per-IDE/agent install notes
-├── assets/                   icon, readme masthead
-└── scripts/                  install-harnesses.py + verify.py + build-adapters.py
+```
+AGENTS.md                 the constitution — every skill and agent inherits it
+DESIGN-LAW.md             style directions, laws and the mixing budget
+VERSION                   1.0.0
+
+agents/                   12 UI roles
+  ui-ux-director           Design Read, dials, style direction, final verdict
+  design-system-engineer   tokens, themes, primitives, variants
+  typography-lead          font roles, scale, measure, fallback metrics, loading
+  color-material-designer  palette, contrast, surfaces, glass/neumorphism
+  layout-responsive-engineer  grid, hero, breakpoints, touch, reflow
+  component-systems-engineer  inventory, state matrix, forms, dialogs, tables
+  motion-designer          purpose, easing, choreography, reduced motion, FPS
+  webgl-creative-engineer  Three.js, shaders, particles, canvas budgets
+  accessibility-lead       WCAG 2.2 AA, keyboard, focus, zoom, screen readers
+  performance-engineer     LCP, CLS, INP, images, fonts, bundles
+  content-designer         labels, CTA copy, errors, trust, anti-slop copy
+  qa-lead                  width ladder, states, keyboard, evidence, verdict
+
+skills/                   32 UI/UX, visual, motion, 3D and product-builder skills
+  ui-ux-pro                core workflow, dials, hard gates, 100-point rubric
+  frontend-design          distinctive art direction and typography
+  design-taste-frontend    anti-slop landing pages and redesigns
+  glassmorphism            glass surfaces, fallback, reduced transparency
+  color-motion             OKLCH palettes, gradients, color interpolation
+  kinetic-typography · svg-animation · logo-animation · isometric-animation
+  scroll-world             scroll-scrubbed cinematic pages
+  60fps-animation · accessible-animation · animation-principles
+  micro-interaction · motion-framer · motion-background · page-transition-animation
+  brand-motion-guidelines · particle-system
+  threejs-animation · shader-glsl
+  gsap-core · gsap-frameworks · gsap-performance · gsap-plugins · gsap-react
+  gsap-scrolltrigger · gsap-timeline · gsap-utils · gsap-web
+  web-artifacts-builder · vercel-react-native-skills
+  Each skill ships assets/ide-adapters/ for AGENTS, CLAUDE, Copilot, Cursor, Windsurf
+
+rules/                    10 always-loaded files
+  design-quality.md        direction, sequence, state floor, evidence
+  anti-slop.md             the banned patterns list
+  typography.md            roles, scale, display, loading, fallback
+  color-material.md        tokens, contrast, dark/light, glass, neumorphism
+  layout-responsive.md     spacing, grid, hero, breakpoints, reflow
+  motion.md                purpose, timing, compositor-only, reduced motion
+  accessibility.md         WCAG 2.2 AA, keyboard, focus, forms, zoom
+  performance.md           Core Web Vitals, images, fonts, delivery
+  frontend-security.md     XSS, secrets, forms, headers, dependencies
+  keyword-triggers.md      keyword → skill routing, mandatory load on match
+
+hooks/
+  hooks.json               PreToolUse + SessionStart + UserPromptSubmit wiring
+  ui-guard.py              blocks the mechanical violations, exit 2
+  session-brief.py         prints the roster, skill index and keyword summary
+  keyword-trigger.py       injects matching SKILL.md paths when the prompt names a keyword
+
+commands/                 7 workflows
+  /pick-style              one recommendation with a reason and rejected alternatives
+  /build-page              Design Read → tokens → build → states → numbers
+  /audit-ui                prioritized findings + hard gates + rubric score
+  /design-tokens           color, type, space, radius, motion tokens
+  /fix-typography          roles, scale, wrapping, loading and fallbacks
+  /review-diff             rules/skills review of changed UI files
+  /ship-check              every hard gate, SHIP or DO-NOT-SHIP
+
+references/
+  skills-index.md          all 32 skills by group with links
+  keyword-triggers.md      keyword → skill map, examples, per-harness wiring
+  keyword-triggers.json    machine source read by the hooks
+  checklists.md            copy-paste gates for every stage
+
+docs/                      install.md · harnesses.md · commands.md · faq.md
+harnesses/                 one guide per IDE / coding agent
+desktop/                   NingX-UITeam Installer — Electron app for Windows/macOS/Linux
+scripts/                   install-harnesses.py · verify.py · build-adapters.py · guard-staged.py
 ```
 
-## Skills at a glance
+<div align="center">
+<img src="https://raw.githubusercontent.com/codeandearnyt/NingX-UITeam/main/assets/readme/divider.svg" alt="" width="100%" />
+</div>
 
-| Group | Skills |
-|---|---|
-| **Core UI/UX** | `ui-ux-pro` · `frontend-design` · `design-taste-frontend` · `glassmorphism` |
-| **Visual** | `color-motion` · `kinetic-typography` · `svg-animation` · `logo-animation` · `isometric-animation` · `scroll-world` |
-| **Motion** | `60fps-animation` · `accessible-animation` · `animation-principles` · `micro-interaction` · `motion-framer` · `motion-background` · `page-transition-animation` · `brand-motion-guidelines` · `particle-system` |
-| **3D / shaders** | `threejs-animation` · `shader-glsl` |
-| **GSAP** | `gsap-core` · `gsap-frameworks` · `gsap-performance` · `gsap-plugins` · `gsap-react` · `gsap-scrolltrigger` · `gsap-timeline` · `gsap-utils` · `gsap-web` |
-| **Product builders** | `web-artifacts-builder` · `vercel-react-native-skills` |
+## The ten non-negotiables
 
-Full table with descriptions: [`references/skills-index.md`](references/skills-index.md).
+Enforced by the guard where mechanically possible, by review where not.
 
-## Works with
+1. **No hex literal in a component.** Semantic tokens only. Raw color lives in the token layer.
+2. **No `outline: none`** without a visible replacement focus style.
+3. **No image without `alt`.**
+4. **No `transition: all`.** Name the properties.
+5. **No animation without a `prefers-reduced-motion` path** in CSS and JS.
+6. **No form input without an associated label.**
+7. **No more than two style treatments per page** — one structural, one surface.
+8. **No emoji as icons** in serious UI; no placeholder copy, no `href="#"`.
+9. **No banned marketing copy** — elevate, unlock, seamless, empower, lorem ipsum, Acme, Jane Doe and the rest.
+10. **No "done" without a check.** Evidence, not adjectives.
 
-| Harness | Skills location | Instructions | Full guide |
-|---|---|---|---|
-| **Claude Code** | `~/.claude/skills/` + plugin CLI | `~/.claude/CLAUDE.md` · `CLAUDE.md` | [harnesses/claude-code.md](harnesses/claude-code.md) |
-| **Codex** | `~/.agents/skills/` | `~/.codex/AGENTS.md` · `AGENTS.md` | [harnesses/codex.md](harnesses/codex.md) |
-| **OpenCode** | `~/.config/opencode/skills/` | `~/.config/opencode/AGENTS.md` · `AGENTS.md` | [harnesses/opencode.md](harnesses/opencode.md) |
-| **Cursor** | `~/.cursor/skills/` · `.cursor/rules/` | `.cursor/rules/ningx-uiteam.mdc` | [harnesses/cursor.md](harnesses/cursor.md) |
-| **Copilot / VS Code** | `~/.copilot/skills/` + `~/.agents/skills/` | `.github/copilot-instructions.md` | [harnesses/copilot-vscode.md](harnesses/copilot-vscode.md) |
-| **Windsurf** | `~/.agents/skills/` | `.windsurfrules` / `global_rules.md` | [harnesses/windsurf.md](harnesses/windsurf.md) |
-| **Antigravity / Gemini** | `~/.gemini/config/skills/` + `~/.agents/skills/` | `GEMINI.md` / `.gemini/AGENTS.md` | [harnesses/antigravity-gemini.md](harnesses/antigravity-gemini.md) |
-| **Cline / Roo / any Agent Skills client** | `.agents/skills/` or project skills dir | `AGENTS.md` | [harnesses/generic.md](harnesses/generic.md) |
-
-Per-skill adapters also live inside every skill at `skills/<name>/assets/ide-adapters/`:
-`AGENTS.md`, `CLAUDE.md`, `copilot-instructions.md`, `cursor-rule.md`, `windsurfrules.md`.
+<div align="center">
+<img src="https://raw.githubusercontent.com/codeandearnyt/NingX-UITeam/main/assets/readme/divider.svg" alt="" width="100%" />
+</div>
 
 ## Install
 
-### Claude Code plugin
+### Claude Code
 
 ```bash
 claude plugin marketplace add codeandearnyt/NingX-UITeam
 claude plugin install ningx-uiteam@ningx-ui
 ```
 
-Or from a local clone:
+Everything loads: agents, skills, rules, commands, hooks.
+
+### Everything else
+
+Codex, OpenCode, Cursor, Copilot, Windsurf, Antigravity, Qoder, or any harness that accepts a system prompt — see [`docs/install.md`](docs/install.md) and [`docs/harnesses.md`](docs/harnesses.md).
+
+The short version: paste `AGENTS.md` and `rules/keyword-triggers.md` into the system prompt, and paste the matched `skills/<name>/SKILL.md` when its keyword appears in the prompt. Or run `python scripts/install-harnesses.py --harness all --scope global` to wire every detected harness. See [`docs/install.md`](docs/install.md) and [`docs/harnesses.md`](docs/harnesses.md).
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/codeandearnyt/NingX-UITeam/main/assets/readme/divider.svg" alt="" width="100%" />
+</div>
+
+## Desktop app
+
+If you would rather click than type. One Aqua window, the same on Windows, macOS, and Linux.
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/codeandearnyt/NingX-UITeam/main/assets/readme/desktop.png" alt="NingX-UITeam Installer — Aqua interface" width="720" />
+</div>
+
+Four buttons — **Install**, **Update**, **Reinstall**, **Uninstall**. It clones this repo into `~/.ningx-uiteam-desktop`, copies all 32 skills into every detected harness's skill directory, writes the keyword rules into its global instructions, and registers the Claude Code plugin when the CLI is present. Update pulls from GitHub on every press and re-wires every harness.
 
 ```bash
-claude --plugin-dir /absolute/path/to/NingX-UITeam
+cd desktop
+npm install
+npm run build
+npm start
 ```
 
-### Wire every harness with the installer
+Build the installers with `npm run dist:win`, `dist:mac`, or `dist:linux`. CI builds all three on a tag push.
 
-```bash
-# preview only
-python scripts/install-harnesses.py --harness all --scope global --dry-run
+**[Download the installer →](https://github.com/codeandearnyt/NingX-UITeam/releases/latest)** — `.exe`, `.dmg` (Intel + Apple Silicon), `.AppImage`, `.deb`.
 
-# install globally into every detected harness
-python scripts/install-harnesses.py --harness all --scope global
+<div align="center">
+<img src="https://raw.githubusercontent.com/codeandearnyt/NingX-UITeam/main/assets/readme/divider.svg" alt="" width="100%" />
+</div>
 
-# or install into one project
-python scripts/install-harnesses.py --harness all --scope project --project-dir /path/to/project
+## Keyword triggers
 
-# remove everything the installer added
-python scripts/install-harnesses.py --harness all --scope global --uninstall
+The prompt names the skill. Every `SKILL.md` description ends with its trigger keywords, and `rules/keyword-triggers.md` carries the keyword → path map in every session.
+
+```
+make a website for me in glassmorphism UI
+  → skills/glassmorphism/SKILL.md         (matched: glassmorphism, glass ui, frosted glass)
+  → baseline: ui-ux-pro, frontend-design, design-taste-frontend
+
+build in 60fps with reduced motion
+  → skills/60fps-animation/SKILL.md       (matched: 60fps, 60 fps)
+  → skills/accessible-animation/SKILL.md  (matched: reduced motion)
 ```
 
-The installer copies all 32 `skills/*/` folders into each harness skill directory and writes a managed `ningx-uiteam` instruction block. It never edits unrelated files. The repo itself is read-only during an install.
+Claude Code runs `hooks/keyword-trigger.py` on every prompt and injects the matched paths automatically. Every other harness reads the same map from `AGENTS.md` + `rules/keyword-triggers.md`. Full map: [`references/keyword-triggers.md`](references/keyword-triggers.md).
 
-### Any harness at all
-
-Copy `AGENTS.md` into the project root (or paste it into the system prompt). When a task matches a skill keyword, point the agent at the matching `skills/<name>/SKILL.md` or drop the skill folder into the harness's skills directory. Adapter files are provided for Cursor, Copilot, Windsurf and Claude Code.
+<div align="center">
+<img src="https://raw.githubusercontent.com/codeandearnyt/NingX-UITeam/main/assets/readme/divider.svg" alt="" width="100%" />
+</div>
 
 ## Use
 
-Say what you are building in normal language; the keyword triggers route the skills:
+```
+/pick-style  pricing page for a dev tool, three tiers, annual toggle
 
-```text
-Make a premium glassmorphism landing page for iPhone 18 Pro.
+  RECOMMENDATION — /pricing
+  Structural: Product-led
+  Surface:    subtle aurora, hero band only
+  Reason:     three tiers is a small, comparable set; a calm product-led frame
+              lets the comparison carry the design
+  Cost:       needs genuinely sparse content — dies with filler
+  Rejected:   Bento (cells would be arbitrary), Kinetic (too loud for pricing)
+
+  Load: skills/ui-ux-pro, skills/frontend-design, skills/design-taste-frontend
 ```
 
-→ loads the UI baseline (`ui-ux-pro`, `frontend-design`, `design-taste-frontend`) + `glassmorphism` + `60fps-animation` / `accessible-animation` when those words appear.
+```
+/build-page  pricing page, three tiers, annual toggle
 
-```text
-Audit the responsive layout and typography on this pricing page.
+  ... Design Read, dials, tokens, states, responsive, verification ...
+
+  PAGE: /pricing
+  Style: Product-led (structural) + subtle aurora surface
+  Anti-slop: PASS
+  LCP 1.2s · CLS 0.00 · INP 60ms · hard gates PASS
+  Widths checked: 320 / 390 / 768 / 1280 / 1440
+  Keyboard: pass · Reduced motion: pass
 ```
 
-→ loads `ui-ux-pro` + relevant typography/layout checks.
+```
+/ship-check  pricing
 
-```text
-Build a scroll-scrubbed hero with a shader background and reduced-motion fallback.
+  Hard gates:      PASS (0 fail)
+  Rubric:          92 / 100
+  Anti-slop:       PASS
+  Accessibility:   PASS (keyboard + contrast + labels + zoom)
+  Performance:     LCP 1.2s · CLS 0.00 · INP 60ms
+  Responsive:      PASS (5 widths + 200% zoom)
+  Reduced motion:  PASS
+
+  VERDICT: SHIP
 ```
 
-→ loads `scroll-world`, `shader-glsl`, `accessible-animation`, and the baseline.
+<div align="center">
+<img src="https://raw.githubusercontent.com/codeandearnyt/NingX-UITeam/main/assets/readme/divider.svg" alt="" width="100%" />
+</div>
 
-Claude Code commands:
+## The mixing rule
 
-```text
-/pick-style pricing page for a dev tool
-/build-page premium product landing page with a glass nav
-/audit-ui src/pages/Home.tsx
-/fix-typography
-/review-diff
-/ship-check
+Two style treatments maximum. One structural, one surface.
+
+| Valid | Why |
+|---|---|
+| `Bento` + subtle aurora hero band | Aurora as atmosphere above a modular tile grid |
+| `Swiss / Minimal` + one kinetic heading | One type moment inside a restrained grid |
+| `Layered Dark` + glass sticky nav | Glass nav over a dark product surface |
+| `Editorial` + SVG line illustrations | Drawn diagrams inside a type-led reading layout |
+
+| Invalid | Why |
+|---|---|
+| `Neumorphism` + `Glass` | Opposite light/material models |
+| `Material-inspired` + `Clay` | Two competing depth systems |
+| `Brutalist` + anything | Brutalism is the absence of style |
+| `Swiss / Minimal` + `Bento` | Two structural systems fighting |
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/codeandearnyt/NingX-UITeam/main/assets/readme/divider.svg" alt="" width="100%" />
+</div>
+
+## The anti-slop gate
+
+Ten hard gates plus a 100-point rubric. A single hard-gate failure blocks the ship.
+
+**UX & IA 20 · Visual craft 20 · Typography 15 · Accessibility 15 · Motion 10 · Responsive 10 · Performance 5 · Content 5**
+
+Hard gates: keyboard trap or unreachable primary action · missing focus indicator · contrast failure · horizontal overflow · broken empty/loading/error state · console error or broken asset · unhandled non-trivial motion · lorem/placeholder identity · destructive action without confirm/undo · no evidence.
+
+The most reliable single detector:
+
+> Are there three identical cards in a row, each with an icon, a heading, and two lines of text?
+
+If yes: do those three things genuinely have equal importance and equal shape? If the answer is not an immediate yes, the row is a default, not a decision.
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/codeandearnyt/NingX-UITeam/main/assets/readme/divider.svg" alt="" width="100%" />
+</div>
+
+## The guard
+
+`hooks/ui-guard.py` runs on every write and exits `2` on a violation. Verified against these cases:
+
+| Input | Result |
+|---|---|
+| `<img src="a.png">` | blocked — A11Y-ALT |
+| `<img src="a.png" alt="Product">` | allowed |
+| `.x{transition:all .3s}` | blocked — PERF-01 |
+| `.x{outline:none}` | blocked — A11Y-FOCUS |
+| `<label for="email">Email</label><input id="email" type="email">` | allowed |
+| `<input type="text" name="email">` | blocked — A11Y-LABEL |
+| `<h1>Elevate your workflow</h1>` | blocked — SLOP-01 |
+| `README.md` with a banned phrase plus `<img>` | allowed — docs are not checked |
+| `app.js` with a hardcoded token pattern | blocked — SEC-SECRET |
+
+An internal error in the guard returns `0`. A guard bug must never break a session.
+
+The guard profile is controlled by `NINGX_UI_GUARD_PROFILE` (`minimal` / `standard` / `strict`) or the plugin `hook_profile` option. See [`USE.md` §9](USE.md) and [`hooks/README.md`](hooks/README.md).
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/codeandearnyt/NingX-UITeam/main/assets/readme/divider.svg" alt="" width="100%" />
+</div>
+
+## The precedence order
+
+```
+AGENTS.md          the constitution
+DESIGN-LAW.md      style directions, laws and mixing budget
+rules/             the always-loaded rules
+skills/            the on-demand detail
+agents/            the role definitions
 ```
 
-Full manual: [`USE.md`](USE.md). Per-harness details: [`docs/harnesses.md`](docs/harnesses.md).
+A rule never overrides the constitution. A skill never overrides a rule. An agent never overrides a skill.
 
-## Rules, hooks and the guard
+<div align="center">
+<img src="https://raw.githubusercontent.com/codeandearnyt/NingX-UITeam/main/assets/readme/divider.svg" alt="" width="100%" />
+</div>
 
-- **Rules** (`rules/*.md`) are always-loaded constraints. The constitution wins over rules; rules win over skills; skills win over role defaults.
-- **Keyword triggers** (`references/keyword-triggers.json`) route prompt words to skill paths. Claude Code does this automatically through `hooks/keyword-trigger.py`; every other harness follows the map from `AGENTS.md`.
-- **Write-time guard** (`hooks/ui-guard.py`): blocks dangerous UI patterns before they land on disk — missing `alt`, unlabeled inputs, `outline: none` with no replacement, `transition: all`, animation without reduced-motion coverage, banned placeholder copy and hardcoded secrets. Exit `2` blocks the write; exit `0` allows it.
-- **Session brief** (`hooks/session-brief.py`): prints roles, skill index and trigger summary at session start.
+## Works with
 
-Run the repository verifier:
+<div align="center">
 
-```bash
-python scripts/verify.py
-```
+<img src="https://raw.githubusercontent.com/codeandearnyt/NingX-UITeam/main/assets/readme/marks.svg" alt="Works with Claude Code, Codex, OpenCode, Cursor, Copilot on Windows, macOS and Linux" width="100%" />
 
-## Precedence
+</div>
 
-1. `AGENTS.md` — the constitution
-2. `DESIGN-LAW.md` — style directions, laws and the mixing budget
-3. `rules/` — always-loaded constraints
-4. `skills/*/SKILL.md` — on-demand craft depth
-5. `agents/*.md` — role ownership
+| Harness | Constitution | Skills | Rules | Commands | Hooks |
+|---|---|---|---|---|---|
+| **Claude Code** | auto | auto | auto | auto | auto |
+| **Codex** | auto | reference the path | reference the path | — | — |
+| **OpenCode** | auto | reference the path | via `instructions` | yes | — |
+| **Cursor** | `.cursor/rules` | reference the path | convert to `.mdc` | — | — |
+| **Copilot** | `.github/copilot-instructions.md` | reference the path | reference the path | — | — |
+| **Windsurf · Antigravity · Qoder** | auto | reference the path | reference the path | — | — |
+| **Anything else** | paste | paste | paste | — | run by hand |
 
-A skill never overrides a rule. An agent never overrides a skill.
+"Auto" means the harness reads the file from the repo root with no configuration. Per-harness setup is in [`docs/harnesses.md`](docs/harnesses.md) and [`harnesses/`](harnesses).
 
-## Relationship to NingX-EnggTeam
+Three things do not transfer automatically: hooks, slash commands and subagent spawning depend on the harness. Everything else — the constitution, the 32 UI skills, the rules, the agents and the per-skill IDE adapters — is portable text. The installer wires eight harness ids: `claude-code`, `codex`, `opencode`, `cursor`, `copilot`, `windsurf`, `antigravity`, `generic`.
 
-NingX-UITeam follows the repository and harness-adapter format of [NingX-EnggTeam](https://github.com/codeandearnyt/NingX-EnggTeam). It is the UI-focused team: the engineering team's skills and 24 UI-type catalogue are not reused here. The 32 skills in `skills/` come from the UI/UX, visual, motion, 3D and product-builder library.
+<div align="center">
+<img src="https://raw.githubusercontent.com/codeandearnyt/NingX-UITeam/main/assets/readme/divider.svg" alt="" width="100%" />
+</div>
+
+## What this is not
+
+- Not a component library. It ships no npm package.
+- Not a template. Every scaffold is a starting point that names its type and its tokens.
+- Not a replacement for taste. It removes the defaults so the choice is visible; the choice is still yours.
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/codeandearnyt/NingX-UITeam/main/assets/readme/divider.svg" alt="" width="100%" />
+</div>
+
+## Contributing
+
+The repo is opinionated on purpose, so the useful contributions are narrow:
+
+- **A new UI skill.** Add `skills/<name>/SKILL.md` with real craft, references and a self-check. Register its keywords in `references/keyword-triggers.json`, run `python scripts/build-adapters.py`, then `python scripts/verify.py`.
+- **A guard rule.** Add the check to `hooks/ui-guard.py`, a test case to `scripts/verify.py`, and a row to [`hooks/README.md`](hooks/README.md).
+- **A harness adapter.** Add a row to [`docs/harnesses.md`](docs/harnesses.md), a guide in `harnesses/`, and the target in `scripts/install-harnesses.py`.
+- **A correction.** Open an issue with the input, the expected result, and the actual result.
+
+Read [`AGENTS.md`](AGENTS.md) before opening a pull request — it is the standard the review applies.
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/codeandearnyt/NingX-UITeam/main/assets/readme/divider.svg" alt="" width="100%" />
+</div>
 
 ## License
 
-Attribution & No-Rebranding License. See [`LICENSE`](LICENSE). Third-party skills retain their original licenses where included in their skill folders.
+**NingX-UITeam License v1.0 — Attribution & No-Rebranding (Private Repository Edition).**
 
-**NingX-UITeam** · Made by **Nitin Sharma** · Private repository
+This is a private repository for authorized collaborators. You can use, modify and build client work with the skills and agents; third-party skills remain under their original licenses inside their folders.
+
+You cannot rebrand it, remove **"Made by Nitin Sharma"**, or publish a derivative under a different project name without written permission.
+
+Full terms in [`LICENSE`](LICENSE).
+
+<br />
+
+<div align="center">
+
+### If this saved you a redesign
+
+A star is the only signal that tells the next person this was worth the read.
+
+<a href="https://github.com/codeandearnyt/NingX-UITeam"><img src="https://img.shields.io/badge/star%20this%20repo-2b7fd4?style=for-the-badge&labelColor=06111c&logo=github&logoColor=white" alt="Star NingX-UITeam on GitHub" /></a>
+<a href="https://github.com/codeandearnyt/NingX-UITeam/releases/latest"><img src="https://img.shields.io/badge/download-installer-5aa7e9?style=for-the-badge&labelColor=06111c" alt="Download the desktop installer" /></a>
+
+</div>
+
+<br />
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/codeandearnyt/NingX-UITeam/main/assets/readme/signoff.svg" alt="Made by Nitin Sharma" width="100%" />
+
+<sub>Built by <a href="https://github.com/codeandearnyt">Nitin Sharma</a> · the animated banners are generated by <a href="assets/readme/generate.mjs"><code>assets/readme/generate.mjs</code></a></sub>
+
+</div>
