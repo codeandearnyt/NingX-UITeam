@@ -1,4 +1,5 @@
 ---
+
 name: scroll-world
 description: >
   Build an immersive scroll-scrubbed "fly through the world" landing page for any
@@ -13,6 +14,7 @@ description: >
   the fallback biller. Use when the user wants a "3D world" /
   "browse-through-the-industry" hero, a scroll cinematic, a diorama landing, or to
   turn a business into a scrollable world.
+  TRIGGER ON - scroll world, scroll-scrubbed, scroll scrubbed, scroll flythrough, camera fly, scroll experience, immersive scroll.
 allowed-tools: Bash, Read, Write, Edit, AskUserQuestion, Skill
 ---
 

@@ -5,7 +5,7 @@
  * Point USERPROFILE (Windows) and HOME (macOS/Linux) at an empty directory and
  * run `node scripts/smoke.js`. The script strips the `claude` CLI from PATH,
  * seeds one config dir per harness, then proves that install really copies all
- * 32 skills into every harness skill directory, writes the managed instruction
+ * 37 skills into every harness skill directory, writes the managed instruction
  * blocks, updates, reinstalls and removes every trace on uninstall.
  *
  *   node scripts/smoke.js
@@ -118,14 +118,14 @@ function hasBlock(file) {
   check("install returned ok", install.ok === true);
   check("source cloned", fs.existsSync(path.join(source, ".git")));
   check("state written", fs.existsSync(path.join(root, "state.json")));
-  check("32 skills in source", fs.readdirSync(path.join(source, "skills")).filter((n) => fs.existsSync(path.join(source, "skills", n, "SKILL.md"))).length === 32);
+  check("37 skills in source", fs.readdirSync(path.join(source, "skills")).filter((n) => fs.existsSync(path.join(source, "skills", n, "SKILL.md"))).length === 37);
   check("representative UI skills present",
     ["ui-ux-pro", "glassmorphism", "60fps-animation", "gsap-web", "threejs-animation"].every((n) => fs.existsSync(path.join(source, "skills", n, "SKILL.md"))));
 
   for (const [label, dir] of expectedSkillDirs) {
     check(`${label} skills copied (${sentinel})`, fs.existsSync(path.join(dir, sentinel, "SKILL.md")));
-    check(`${label} skills complete (32)`,
-      fs.existsSync(dir) && fs.readdirSync(dir).filter((n) => fs.existsSync(path.join(dir, n, "SKILL.md"))).length === 32);
+    check(`${label} skills complete (37)`,
+      fs.existsSync(dir) && fs.readdirSync(dir).filter((n) => fs.existsSync(path.join(dir, n, "SKILL.md"))).length === 37);
   }
   for (const file of expectedRuleFiles) {
     check(`rule block written: ${path.relative(home, file)}`, hasBlock(file));
@@ -133,7 +133,7 @@ function hasBlock(file) {
   }
 
   const state = JSON.parse(read(path.join(root, "state.json")) || "{}");
-  check("state records wiring manifest", Boolean(state.wiring && state.wiring.skills && state.wiring.skills.length === 32));
+  check("state records wiring manifest", Boolean(state.wiring && state.wiring.skills && state.wiring.skills.length === 37));
   check("state records 7 wired harnesses", Boolean(state.wiring && state.wiring.harnesses && state.wiring.harnesses.length === 7));
 
   const after = await installer.status("smoke");
@@ -141,7 +141,7 @@ function hasBlock(file) {
   check("version read from VERSION", typeof after.version === "string" && after.version.length > 0);
   check("commit recorded", typeof after.commit === "string" && after.commit.length === 40);
   check("status reports all 7 harnesses wired", after.harnesses.filter((h) => h.wired).length === 7);
-  check("status reports 32 skills per harness", after.harnesses.filter((h) => h.wired && h.skills === 32).length === 7);
+  check("status reports 37 skills per harness", after.harnesses.filter((h) => h.wired && h.skills === 37).length === 7);
 
   process.stdout.write("\nupdate\n");
   const update = await installer.run("update", log);

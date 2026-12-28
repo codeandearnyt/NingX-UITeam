@@ -1,5 +1,5 @@
 ---
-description: MANDATORY TRIGGER - activate whenever the prompt contains: anti-slop, design taste, template look, generic design, ai slop, landing page, portfolio design, redesign, taste, premium landing, hero section, page redesign. Anti-slop frontend skill for landing pages, portfolios, and redesigns. The agent reads the brief, infers the right design direction, and ships interfaces that do not look templated. Real design systems when applicable, a...
+description: MANDATORY TRIGGER - activate whenever the prompt contains: anti-slop, design taste, template look, generic design, ai slop, landing page, portfolio design, redesign, taste, premium landing, hero section, page redesign, ui, design. Anti-slop frontend skill for landing pages, portfolios, and redesigns. The agent reads the brief, infers the right design direction, and ships interfaces that do not look templated. Real design systems when applicable, a...
 globs: ["**/*.html", "**/*.css", "**/*.scss", "**/*.js", "**/*.jsx", "**/*.ts", "**/*.tsx", "**/*.vue", "**/*.svelte"]
 alwaysApply: false
 ---
@@ -7,13 +7,13 @@ alwaysApply: false
 
 **Skill:** `design-taste-frontend` · **Layer:** core · **Made by Nitin Sharma**
 
-**MANDATORY TRIGGER KEYWORDS:** Whenever the user prompt contains any of these (case-insensitive, including plural/derivative forms), activate this skill: anti-slop, design taste, template look, generic design, ai slop, landing page, portfolio design, redesign, taste, premium landing, hero section, page redesign.
+**MANDATORY TRIGGER KEYWORDS:** Whenever the user prompt contains any of these (case-insensitive, including plural/derivative forms), activate this skill: anti-slop, design taste, template look, generic design, ai slop, landing page, portfolio design, redesign, taste, premium landing, hero section, page redesign, ui, design.
 
 **Full skill:** `skills/design-taste-frontend/SKILL.md` (relative to the NingX-UITeam repository root). Read it before implementing.
 
 ## What this skill does
 
-Anti-slop frontend skill for landing pages, portfolios, and redesigns. The agent reads the brief, infers the right design direction, and ships interfaces that do not look templated. Real design systems when applicable, audit-first on redesigns, strict pre-flight check.
+Anti-slop frontend skill for landing pages, portfolios, and redesigns. The agent reads the brief, infers the right design direction, and ships interfaces that do not look templated. Real design systems when applicable, audit-first on redesigns, strict pre-flight check. TRIGGER ON - anti-slop, design taste, template look, generic design, ai slop, landing page, portfolio design, redesign, taste, premium landing, hero section, page redesign, ui, design, website, web design.
 
 ## Working contract
 

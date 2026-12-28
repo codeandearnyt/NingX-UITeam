@@ -8,7 +8,7 @@
 
 ## What this skill does
 
-Official GSAP skill for gsap.utils — clamp, mapRange, normalize, interpolate, random, snap, toArray, wrap, pipe. Use when the user asks about gsap.utils, clamp, mapRange, random, snap, toArray, wrap, or helper utilities in GSAP.
+Official GSAP skill for gsap.utils — clamp, mapRange, normalize, interpolate, random, snap, toArray, wrap, pipe. Use when the user asks about gsap.utils, clamp, mapRange, random, snap, toArray, wrap, or helper utilities in GSAP. TRIGGER ON - gsap utils, gsap clamp, maprange, gsap wrap, gsap quickto, gsap random, gsap snap.
 
 ## Working contract
 

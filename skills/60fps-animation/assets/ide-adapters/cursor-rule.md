@@ -13,7 +13,7 @@ alwaysApply: false
 
 ## What this skill does
 
-This skill should be used when the user asks to "fix janky CSS animation", "make animation 60fps", "stop layout thrashing", "animate width/height/top/left smoothly", "convert animation to transform", "animate box-shadow performantly", "animate height auto", "FLIP animation", or "why is my scroll/hover animation choppy".
+This skill should be used when the user asks to "fix janky CSS animation", "make animation 60fps", "stop layout thrashing", "animate width/height/top/left smoothly", "convert animation to transform", "animate box-shadow performantly", "animate height auto", "FLIP animation", or "why is my scroll/hover animation choppy". TRIGGER ON - 60fps, 60 fps, 60-fps, janky animation, janky scroll, choppy animation, layout thrashing, flip animation, animate width, animate height, animate box-shadow, high frame rate.
 
 ## Working contract
 

@@ -2,13 +2,13 @@
 
 **Skill:** `frontend-design` · **Layer:** core · **Made by Nitin Sharma**
 
-**MANDATORY TRIGGER KEYWORDS:** Whenever the user prompt contains any of these (case-insensitive, including plural/derivative forms), activate this skill: frontend design, art direction, visual identity, aesthetic direction, distinctive design, creative direction, design composition, page design.
+**MANDATORY TRIGGER KEYWORDS:** Whenever the user prompt contains any of these (case-insensitive, including plural/derivative forms), activate this skill: frontend design, art direction, visual identity, aesthetic direction, distinctive design, creative direction, design composition, page design, ui, design, frontend, website design, visual design.
 
 **Full skill:** `skills/frontend-design/SKILL.md` (relative to the NingX-UITeam repository root). Read it before implementing.
 
 ## What this skill does
 
-Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults.
+Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults. TRIGGER ON - frontend design, art direction, visual identity, aesthetic direction, distinctive design, creative direction, design composition, page design, ui, design, frontend, website design, visual design.
 
 ## Working contract
 

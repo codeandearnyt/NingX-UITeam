@@ -8,7 +8,7 @@
 
 ## What this skill does
 
-This skill should be used when the user asks to "add a hover/press effect", "animate a toggle or switch", "build an animated like button", "make a toast/snackbar slide in", "animate a drawer or modal", "animate list reordering or add/remove", "do a shared-element layout transition", or "polish UI feedback". Covers UI motion with Framer Motion (motion/react) and modern CSS.
+This skill should be used when the user asks to "add a hover/press effect", "animate a toggle or switch", "build an animated like button", "make a toast/snackbar slide in", "animate a drawer or modal", "animate list reordering or add/remove", "do a shared-element layout transition", or "polish UI feedback". Covers UI motion with Framer Motion (motion/react) and modern CSS. TRIGGER ON - micro-interaction, microinteraction, micro interaction, hover effect, press effect, toggle animation, like button, toast animation, drawer animation, modal animation, shared element transition, tactile feedback.
 
 ## Working contract
 

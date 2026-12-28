@@ -13,7 +13,7 @@ alwaysApply: false
 
 ## What this skill does
 
-Official GSAP skill for performance — prefer transforms, avoid layout thrashing, will-change, batching. Use when optimizing GSAP animations, reducing jank, or when the user asks about animation performance, FPS, or smooth 60fps.
+Official GSAP skill for performance — prefer transforms, avoid layout thrashing, will-change, batching. Use when optimizing GSAP animations, reducing jank, or when the user asks about animation performance, FPS, or smooth 60fps. TRIGGER ON - gsap performance, gsap jank, gsap scroll performance, gsap lag, gsap will-change.
 
 ## Working contract
 

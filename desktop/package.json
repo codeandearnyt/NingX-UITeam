@@ -1,8 +1,8 @@
 {
   "name": "ningx-uiteam-installer",
   "productName": "NingX-UITeam Installer",
-  "version": "1.0.0",
-  "description": "Desktop installer and updater for NingX-UITeam. One Aqua interface, identical on Windows, macOS, and Linux.",
+  "version": "1.1.0",
+  "description": "Desktop installer and updater for NingX-UITeam (37 skills, auto-router, production gate). One Aqua interface, identical on Windows, macOS, and Linux.",
   "author": {
     "name": "Nitin Sharma",
     "email": "codeandearnyt@users.noreply.github.com"

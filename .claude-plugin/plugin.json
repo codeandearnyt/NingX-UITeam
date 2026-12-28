@@ -1,7 +1,7 @@
 {
   "name": "ningx-uiteam",
-  "version": "1.0.0",
-  "description": "NingX-UITeam - Senior UI/UX Design Team for AI coding harnesses. 32 UI, visual, motion, 3D and product-builder skills, 12 roles, 10 rule files, per-IDE adapters, keyword triggers that load the right skill from the prompt, and a write-time UI guard. Made by Nitin Sharma.",
+  "version": "1.1.0",
+  "description": "NingX-UITeam - Senior UI/UX Design Team for AI coding harnesses. 37 skills: UI/UX, visual, motion, motion graphics, 3D, production, security, QA and always-on router, 12 roles, 10 rule files, per-IDE adapters and all-skill digests, keyword triggers that load the right skill from the prompt, and a write-time UI guard. Made by Nitin Sharma.",
   "author": {
     "name": "Nitin Sharma"
   },

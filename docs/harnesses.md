@@ -14,6 +14,7 @@
 | Windsurf | `windsurf` | `.agents/skills/` | `~/.agents/skills/` | `.windsurfrules`, global `global_rules.md` |
 | Antigravity / Gemini | `antigravity` | `.agents/skills/` | `~/.gemini/config/skills/`, `~/.agents/skills/` | `GEMINI.md`, `~/.gemini/AGENTS.md` |
 | Cline / Roo / generic | `generic` | `.agents/skills/` | `~/.agents/skills/` | `AGENTS.md` |
+| PATCH CODER / Skills catalog | `patch-coder` | `.agents/skills/` | `~/.agents/skills/` | `AGENTS.md` |
 
 ## Universal fallback
 

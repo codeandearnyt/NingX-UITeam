@@ -320,7 +320,7 @@ function banner() {
   </g>
 
   <text x="72" y="160" font-family="${FONT}" font-size="19" fill="#9dbbd8">
-    Thirty-two UI skills · twelve roles · ten rules · one guard
+    Thirty-seven skills · twelve roles · eleven rules · one guard
   </text>
 
   <!-- section label, led by a chip of the house spectrum -->
@@ -357,7 +357,7 @@ function banner() {
 
 function typing() {
   const phrases = [
-    "32 UI/UX skills, each with real craft depth",
+    "37 UI skills: UI, motion, 3D, production and security",
     "12 senior roles that own specific decisions",
     "one guard that blocks the defaults before they land",
   ];
@@ -430,7 +430,7 @@ function typing() {
     })
     .join("\n");
 
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="32 UI skills, 12 senior roles, one guard">
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="37 skills, 12 senior roles, one guard">
   <title>What it ships</title>
   <defs>
     <linearGradient id="term" x1="0" y1="0" x2="0.6" y2="1">
@@ -580,7 +580,7 @@ function footer() {
   <text x="600" y="52" text-anchor="middle" font-family="${FONT}" font-size="16"
         font-weight="700" fill="${C.light}">Made by Nitin Sharma</text>
   <text x="600" y="74" text-anchor="middle" font-family="${FONT}" font-size="12"
-        fill="${C.muted}">Thirty-two UI skills · twelve roles · one guard</text>
+        fill="${C.muted}">Thirty-seven skills · twelve roles · one guard</text>
 </svg>
 `;
 }

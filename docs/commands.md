@@ -9,5 +9,9 @@
 | `/fix-typography` | optional target | Font role/scale/measure/loading fixes + checks |
 | `/review-diff` | optional scope | Rules/skills review of changed UI files |
 | `/ship-check` | optional scope | Final gates and ship/no-ship verdict |
+| `/route-check` | prompt | Matched languages/bundles, full skills + all-skill digests |
+| `/audit-security` | project [url] | Secrets/deps/SAST/auth/headers audit with PASS/FAIL/NOT VERIFIED |
+| `/test-all` | project [url] | Full QA matrix + evidence report |
+| `/ship-production` | project [url] | Completeness + build/tests + QA + security → SHIP/NO-SHIP |
 
 Each command lives in `commands/<name>.md`. On harnesses without slash commands, open the file and follow its steps manually.

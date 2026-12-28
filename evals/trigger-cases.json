@@ -1,0 +1,22 @@
+[
+  {"id": "ui-basic", "prompt": "ek UI banao", "full": ["ui-ux-pro", "frontend-design", "accessible-animation", "production-readiness", "security-audit", "qa-automation"]},
+  {"id": "ui-english", "prompt": "build a clean UI for a SaaS dashboard", "full": ["ui-ux-pro", "production-readiness", "security-audit"]},
+  {"id": "landing", "prompt": "landing page for a dev tool", "full": ["design-taste-frontend", "ui-ux-pro"]},
+  {"id": "glassmorphism", "prompt": "glassmorphism landing page with 60fps", "full": ["glassmorphism", "60fps-animation", "accessible-animation", "production-readiness"]},
+  {"id": "motion-graphics", "prompt": "motion graphics wala hero banao", "full": ["motion-graphics", "animation-principles", "motion-framer", "kinetic-typography", "svg-animation", "accessible-animation"]},
+  {"id": "motion-design", "prompt": "motion design animation", "full": ["motion-graphics", "animation-principles", "micro-interaction"]},
+  {"id": "kinetic", "prompt": "kinetic typography title sequence", "full": ["motion-graphics", "kinetic-typography"]},
+  {"id": "3d-shader", "prompt": "3d hero with shader", "full": ["threejs-animation", "shader-glsl", "particle-system"]},
+  {"id": "webgl", "prompt": "webgl shader background", "full": ["threejs-animation", "shader-glsl"]},
+  {"id": "gsap", "prompt": "gsap scrolltrigger scroll animation", "full": ["gsap-core", "gsap-web", "gsap-scrolltrigger", "gsap-performance"]},
+  {"id": "framer", "prompt": "framer motion page transition", "full": ["motion-framer", "page-transition-animation"]},
+  {"id": "react-native", "prompt": "React Native app screen", "full": ["vercel-react-native-skills", "ui-ux-pro"]},
+  {"id": "security", "prompt": "security audit karo aur vulnerability scan karo", "full": ["security-audit", "production-readiness", "qa-automation"]},
+  {"id": "production", "prompt": "production ready banao full code do", "full": ["production-readiness", "security-audit", "qa-automation"]},
+  {"id": "hindi-ui", "prompt": "मुझे एक सुंदर वेबसाइट बनाओ", "full": ["ui-ux-pro", "frontend-design", "design-taste-frontend", "production-readiness"]},
+  {"id": "hindi-motion", "prompt": "मोशन ग्राफ़िक्स वाला हीरो बनाओ", "full": ["motion-graphics", "animation-principles", "kinetic-typography", "60fps-animation"]},
+  {"id": "hindi-security", "prompt": "सुरक्षा ऑडिट करो", "full": ["security-audit", "production-readiness"]},
+  {"id": "hinglish-glass", "prompt": "glass wala ui banao premium", "full": ["glassmorphism", "ui-ux-pro", "accessible-animation"]},
+  {"id": "hinglish-audit", "prompt": "ui audit karo aur accessibility check karo", "full": ["ui-ux-pro", "qa-automation", "accessible-animation"]},
+  {"id": "all-skills", "prompt": "apply all skills and build full production UI", "all_full": true}
+]

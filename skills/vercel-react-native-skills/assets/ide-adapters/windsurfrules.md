@@ -8,7 +8,7 @@
 
 ## What this skill does
 
-React Native Skills skill.
+TRIGGER ON - react native, react-native, expo, mobile ui, native app, flatlist, react native performance, mobile interface.
 
 ## Working contract
 

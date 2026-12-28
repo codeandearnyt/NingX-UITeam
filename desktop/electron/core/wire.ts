@@ -78,6 +78,11 @@ const UI_SKILL_NAMES = [
   "gsap-web",
   "web-artifacts-builder",
   "vercel-react-native-skills",
+  "ningx-ui-router",
+  "production-readiness",
+  "security-audit",
+  "qa-automation",
+  "motion-graphics",
 ];
 
 const BLOCK_RE = new RegExp(

@@ -4,15 +4,15 @@
     "name": "Nitin Sharma"
   },
   "metadata": {
-    "description": "NingX-UITeam - a senior UI/UX design team for AI coding harnesses. 32 UI skills, 12 roles, 10 rule files, keyword triggers, per-IDE adapters and a write-time guard. Made by Nitin Sharma.",
-    "version": "1.0.0"
+    "description": "NingX-UITeam - a senior UI/UX design team for AI coding harnesses. 37 skills, auto-router, production/security gate, 12 roles, 10 rule files, keyword triggers, per-IDE adapters and a write-time guard. Made by Nitin Sharma.",
+    "version": "1.1.0"
   },
   "plugins": [
     {
       "name": "ningx-uiteam",
       "source": "./",
       "description": "NingX-UITeam - UI/UX, typography, color, layout, motion, accessibility, performance and 3D craft for Claude Code and other harnesses. Made by Nitin Sharma.",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": {
         "name": "Nitin Sharma"
       },
@@ -33,5 +33,5 @@
       "category": "design"
     }
   ],
-  "version": "1.0.0"
+  "version": "1.1.0"
 }

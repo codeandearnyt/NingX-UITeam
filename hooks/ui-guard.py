@@ -127,6 +127,8 @@ def check(file_path: str, content: str):
         found.append(("SLOP-02", "dead href=\"#\" link"))
     if re.search(r"dangerouslySetInnerHTML", content) and not re.search(r"DOMPurify|sanitize", content, re.IGNORECASE):
         found.append(("SEC-XSS", "dangerouslySetInnerHTML without DOMPurify/sanitizer"))
+    if ext in {".js", ".mjs", ".cjs", ".jsx", ".ts", ".tsx", ".vue", ".svelte", ".astro", ".html", ".htm"} and re.search(r"(?<![\w.])eval\s*\(|new\s+Function\s*\(|document\.write\s*\(", content):
+        found.append(("SEC-EVAL", "dynamic code execution (eval / new Function / document.write)"))
     if SECRET_RE.search(content):
         found.append(("SEC-SECRET", "hardcoded secret/token pattern in source"))
 

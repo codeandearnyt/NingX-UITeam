@@ -99,6 +99,11 @@ const UI_SKILL_NAMES = new Set([
   "gsap-web",
   "web-artifacts-builder",
   "vercel-react-native-skills",
+  "ningx-ui-router",
+  "production-readiness",
+  "security-audit",
+  "qa-automation",
+  "motion-graphics",
 ]);
 
 export function harnessSpecs(): Spec[] {

@@ -8,7 +8,7 @@
 
 ## What this skill does
 
-Official GSAP skill for timelines — gsap.timeline(), position parameter, nesting, playback. Use when sequencing animations, choreographing keyframes, or when the user asks about animation sequencing, timelines, or animation order (in GSAP or when recommending a library that supports timelines).
+Official GSAP skill for timelines — gsap.timeline(), position parameter, nesting, playback. Use when sequencing animations, choreographing keyframes, or when the user asks about animation sequencing, timelines, or animation order (in GSAP or when recommending a library that supports timelines). TRIGGER ON - gsap timeline, timeline animation, sequence animation, position parameter, gsap stagger.
 
 ## Working contract
 

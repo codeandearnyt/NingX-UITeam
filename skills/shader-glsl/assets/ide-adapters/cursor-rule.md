@@ -1,5 +1,5 @@
 ---
-description: MANDATORY TRIGGER - activate whenever the prompt contains: glsl, shader background, shader hero, fragment shader, vertex shader, shadertoy, raymarch, raymarching, noise shader, sdf, shader material, post-processing, chromatic aberration. This skill should be used when the user asks to "write a fragment shader", "make a GLSL gradient/noise/plasma background", "create an image transition (dissolve, displacement, glitch)", "add distortion or chromatic aberr...
+description: MANDATORY TRIGGER - activate whenever the prompt contains: glsl, shader background, shader hero, fragment shader, vertex shader, shadertoy, raymarch, raymarching, noise shader, sdf, shader material, post-processing, chromatic aberration, shader. This skill should be used when the user asks to "write a fragment shader", "make a GLSL gradient/noise/plasma background", "create an image transition (dissolve, displacement, glitch)", "add distortion or chromatic aberr...
 globs: ["**/*.html", "**/*.css", "**/*.scss", "**/*.js", "**/*.jsx", "**/*.ts", "**/*.tsx", "**/*.vue", "**/*.svelte"]
 alwaysApply: false
 ---
@@ -7,13 +7,13 @@ alwaysApply: false
 
 **Skill:** `shader-glsl` · **Layer:** 3d · **Made by Nitin Sharma**
 
-**MANDATORY TRIGGER KEYWORDS:** Whenever the user prompt contains any of these (case-insensitive, including plural/derivative forms), activate this skill: glsl, shader background, shader hero, fragment shader, vertex shader, shadertoy, raymarch, raymarching, noise shader, sdf, shader material, post-processing, chromatic aberration.
+**MANDATORY TRIGGER KEYWORDS:** Whenever the user prompt contains any of these (case-insensitive, including plural/derivative forms), activate this skill: glsl, shader background, shader hero, fragment shader, vertex shader, shadertoy, raymarch, raymarching, noise shader, sdf, shader material, post-processing, chromatic aberration, shader.
 
 **Full skill:** `skills/shader-glsl/SKILL.md` (relative to the NingX-UITeam repository root). Read it before implementing.
 
 ## What this skill does
 
-This skill should be used when the user asks to "write a fragment shader", "make a GLSL gradient/noise/plasma background", "create an image transition (dissolve, displacement, glitch)", "add distortion or chromatic aberration", "build an SDF shape shader", "wire up a Three.js ShaderMaterial with uniforms", or "do GPU post-processing". Covers GLSL fragment shaders, noise/fbm, SDFs, domain warping, transitions, and Three.js integration.
+This skill should be used when the user asks to "write a fragment shader", "make a GLSL gradient/noise/plasma background", "create an image transition (dissolve, displacement, glitch)", "add distortion or chromatic aberration", "build an SDF shape shader", "wire up a Three.js ShaderMaterial with uniforms", or "do GPU post-processing". Covers GLSL fragment shaders, noise/fbm, SDFs, domain warping, transitions, and Three.js integration. TRIGGER ON - glsl, shader background, shader hero, fragment shader, vertex shader, shadertoy, raymarch, raymarching, noise shader, sdf, shader material, post-processing, chromatic aberration, shader, shader effect, shader animation.
 
 ## Working contract
 

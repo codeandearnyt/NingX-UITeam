@@ -13,7 +13,7 @@ alwaysApply: false
 
 ## What this skill does
 
-Use when the user asks for UI/UX design, a landing page, web app interface, redesign, design system, typography/font pairing, color system, component states, responsive fixes, accessibility audit, motion polish, or a UI quality review. Turns a brief into a distinctive, accessible, responsive, fast interface through audit, art direction, tokens, build and QA.
+Use when the user asks for UI/UX design, a landing page, web app interface, redesign, design system, typography/font pairing, color system, component states, responsive fixes, accessibility audit, motion polish, or a UI quality review. Turns a brief into a distinctive, accessible, responsive, fast interface through audit, art direction, tokens, build and QA. TRIGGER ON - ui/ux, ui ux, design system, redesign, ui audit, ux audit, design audit, typography, font pairing, component states, ui review, ux review, design plan, design tokens, wcag, responsive design.
 
 ## Working contract
 

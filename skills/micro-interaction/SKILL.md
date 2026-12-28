@@ -1,6 +1,7 @@
 ---
+
 name: micro-interaction
-description: This skill should be used when the user asks to "add a hover/press effect", "animate a toggle or switch", "build an animated like button", "make a toast/snackbar slide in", "animate a drawer or modal", "animate list reordering or add/remove", "do a shared-element layout transition", or "polish UI feedback". Covers UI motion with Framer Motion (motion/react) and modern CSS.
+description: This skill should be used when the user asks to "add a hover/press effect", "animate a toggle or switch", "build an animated like button", "make a toast/snackbar slide in", "animate a drawer or modal", "animate list reordering or add/remove", "do a shared-element layout transition", or "polish UI feedback". Covers UI motion with Framer Motion (motion/react) and modern CSS. TRIGGER ON - micro-interaction, microinteraction, micro interaction, hover effect, press effect, toggle animation, like button, toast animation, drawer animation, modal animation, shared element transition, tactile feedback.
 version: 0.1.0
 ---
 

@@ -13,14 +13,15 @@ NingX-UITeam/
   CLAUDE.md / GEMINI.md  root adapters
   .claude-plugin/        Claude Code plugin + marketplace
   agents/                12 UI roles
-  skills/                32 UI skills + assets/ide-adapters/ in each
-  rules/                 10 always-loaded rules
-  commands/              7 workflows
+  skills/                37 skills + assets/ide-adapters/ in each
+  rules/                 11 always-loaded rules
+  commands/              11 workflows
   hooks/                 keyword router, session brief, UI guard
   references/            keyword map, skills index, checklists
   docs/                  install / harnesses / commands / faq
   harnesses/             per-harness guides
-  scripts/               installer, verifier, adapter builder
+  scripts/               installer, verifier, adapter/digest builders, router, trigger evals, security scanner, production gate
+  templates/ci/          production CI workflow template
 ```
 
 ## Option A — Claude Code plugin

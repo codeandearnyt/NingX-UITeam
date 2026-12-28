@@ -35,10 +35,10 @@ State lives in `~/.ningx-uiteam-desktop`:
 
 | Button | What runs |
 |---|---|
-| **Install** | `git clone --depth 1` → copy all 32 skills into every detected harness's skill directory → write the managed keyword-rule block into its global instruction file → run the optional Claude Code plugin CLI if `claude` resolves → write state |
+| **Install** | `git clone --depth 1` → copy all 37 skills into every detected harness's skill directory → write the managed keyword-rule block into its global instruction file → run the optional Claude Code plugin CLI if `claude` resolves → write state |
 | **Update** | `git fetch` + `git reset --hard origin/main` → refresh the skill copies and instruction blocks in every detected harness → refresh the optional Claude Code plugin |
 | **Reinstall** | Uninstall, then Install |
-| **Uninstall** | Remove the 32 NingX skill dirs and block out of every harness → `claude plugin uninstall` / `marketplace remove` when available → delete `source/` and `state.json` |
+| **Uninstall** | Remove the 37 NingX skill dirs and block out of every harness → `claude plugin uninstall` / `marketplace remove` when available → delete `source/` and `state.json` |
 
 The install is the filesystem wiring: the skills are copied into the real skill directories and the rule block is written into the real instruction files, verified on disk, and recorded in `state.json`. Claude Code's plugin CLI is a second path only — it runs when `claude` resolves, and if the CLI is absent the skills are still installed into `~/.claude/skills`. Nothing is swallowed: copy errors fail the operation and the log names the file.
 

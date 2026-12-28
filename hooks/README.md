@@ -30,3 +30,8 @@ Profiles: `NINGX_UI_GUARD_PROFILE=minimal|standard|strict` (or Claude plugin opt
 The guard checks only source files with code extensions, so documentation edits are not blocked for mentioning a banned phrase. If it blocks a write, fix the source; never edit the guard to bypass.
 
 All hook scripts are read-only and always exit 0 except `ui-guard.py`, which returns 2 on violations.
+
+
+## v1.1 router
+
+`keyword-trigger.py` delegates to `hooks/router_core.py` and `references/keyword-triggers.json` v2: 178 English + 162 Hinglish + 182 Hindi/Devanagari keywords, bundle routing, mandatory baseline full-load and an all-skill digest list so every one of the 37 skills is represented. `python scripts/route-prompt.py "<prompt>" --json` gives the same route from any harness/CI.

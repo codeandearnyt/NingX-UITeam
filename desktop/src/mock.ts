@@ -14,7 +14,7 @@ import type { LogLine, NingxBridge, Status } from "./types";
 
 const STATUS: Status = {
   installed: true,
-  version: "1.0.0",
+  version: "1.1.0",
   commit: "7c922ff4a1b2c3d4e5f60718293a4b5c6d7e8f90",
   installedAt: new Date().toISOString(),
   sourceDir: "~/.ningx-uiteam-desktop/source",
@@ -27,7 +27,7 @@ const STATUS: Status = {
       wiring: ".claude/skills + CLAUDE.md + plugin CLI",
       managed: true,
       wired: true,
-      skills: 32,
+      skills: 37,
       targets: ["~/.claude/skills", "~/.claude/CLAUDE.md"],
     },
     {
@@ -38,7 +38,7 @@ const STATUS: Status = {
       wiring: ".agents/skills + .codex/AGENTS.md",
       managed: true,
       wired: true,
-      skills: 32,
+      skills: 37,
       targets: ["~/.agents/skills", "~/.codex/AGENTS.md"],
     },
     {
@@ -49,7 +49,7 @@ const STATUS: Status = {
       wiring: ".config/opencode/skills + AGENTS.md",
       managed: true,
       wired: true,
-      skills: 32,
+      skills: 37,
       targets: ["~/.config/opencode/skills", "~/.config/opencode/AGENTS.md"],
     },
     {
@@ -71,7 +71,7 @@ const STATUS: Status = {
       wiring: ".copilot/skills + copilot-instructions.md",
       managed: true,
       wired: true,
-      skills: 32,
+      skills: 37,
       targets: ["~/.copilot/skills", "~/.copilot/copilot-instructions.md"],
     },
     {
@@ -99,7 +99,7 @@ const STATUS: Status = {
   ],
   latestCommit: "7c922ff4a1b2c3d4e5f60718293a4b5c6d7e8f90",
   updateAvailable: false,
-  appVersion: "1.0.0",
+  appVersion: "1.1.0",
   repo: "codeandearnyt/NingX-UITeam",
   gitFound: true,
   claudeFound: true,
@@ -111,10 +111,10 @@ const SAMPLE: LogLine[] = [
   { level: "cmd", text: "$ git clone --depth 1 https://github.com/codeandearnyt/NingX-UITeam.git" },
   { level: "info", text: "Cloning into '/home/you/.ningx-uiteam-desktop/source'..." },
   { level: "info", text: "Wiring skills into every detected harness" },
-  { level: "ok", text: "Installed 32 skills -> ~/.claude/skills" },
-  { level: "ok", text: "Installed 32 skills -> ~/.agents/skills" },
-  { level: "ok", text: "Wired Claude Code: 32 skills + 1 instruction file(s)" },
-  { level: "ok", text: "Wired Codex: 32 skills + 1 instruction file(s)" },
+  { level: "ok", text: "Installed 37 skills -> ~/.claude/skills" },
+  { level: "ok", text: "Installed 37 skills -> ~/.agents/skills" },
+  { level: "ok", text: "Wired Claude Code: 37 skills + 1 instruction file(s)" },
+  { level: "ok", text: "Wired Codex: 37 skills + 1 instruction file(s)" },
   { level: "ok", text: "Installed — 3 harness(es) wired." },
 ];
 
@@ -145,7 +145,7 @@ export function ensureBridge(): void {
     checkUpdate: async () => ({
       available: false,
       version: null,
-      current: "1.0.0",
+      current: "1.1.0",
       note: "You are on the latest version.",
     }),
     installUpdate: async () => ({ ok: false, note: "Preview only." }),

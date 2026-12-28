@@ -2,13 +2,13 @@
 
 <img src="assets/readme/masthead.svg" alt="NingX-UITeam — senior UI/UX design team. Works with Claude Code, Codex, OpenCode, Cursor, Copilot, Windsurf, Antigravity and more on Windows, macOS and Linux." width="100%" />
 
-<img src="assets/readme/typing.svg" alt="32 UI skills, 12 roles, one guard" width="100%" />
+<img src="assets/readme/typing.svg" alt="37 skills, 12 roles, one guard" width="100%" />
 
 <br />
 
-[![Version](https://img.shields.io/badge/version-1.0.0-2b7fd4?style=for-the-badge&labelColor=06111c)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-1.1.0-2b7fd4?style=for-the-badge&labelColor=06111c)](CHANGELOG.md)
 [![Roles](https://img.shields.io/badge/roles-12-5aa7e9?style=for-the-badge&labelColor=06111c)](agents)
-[![Skills](https://img.shields.io/badge/skills-32-a9d8f8?style=for-the-badge&labelColor=06111c)](references/skills-index.md)
+[![Skills](https://img.shields.io/badge/skills-37-a9d8f8?style=for-the-badge&labelColor=06111c)](references/skills-index.md)
 [![Platforms](https://img.shields.io/badge/win%20·%20macos%20·%20linux-1c66b8?style=for-the-badge&labelColor=06111c)](desktop)
 [![License](https://img.shields.io/badge/license-no--rebranding-c02b2b?style=for-the-badge&labelColor=06111c)](LICENSE)
 
@@ -34,9 +34,9 @@
 </td>
 <td valign="middle">
 
-### A senior UI/UX design team for AI coding harnesses
+### A senior UI/UX design team for AI coding harnesses — auto-routed, production-gated
 
-Twelve UI roles. Thirty-two loadable UI/UX, visual, motion, GSAP, 3D and product-builder skills. Ten always-loaded rule files. Keyword triggers that load the right skill from the prompt's own words. One write-time guard that blocks the mechanical violations before they land on disk. Every skill ships five IDE adapters, and the cross-platform installer wires eight harness targets.
+Twelve UI roles. Thirty-seven loadable skills: UI/UX, visual, motion, GSAP, 3D, motion graphics, production, security, QA and the auto-router. Eleven always-loaded rule files. Keyword triggers that load the right skill from the prompt's own words. One write-time guard that blocks the mechanical violations before they land on disk. Every skill ships five IDE adapters; the keyword-rich auto-router triggers on English, Hinglish and Hindi prompts; the cross-platform installer wires nine harness targets.
 
 The point is not to describe good web work. **The point is to make a model produce it, and to fail the build when it doesn't.**
 
@@ -58,7 +58,7 @@ The point is not to describe good web work. **The point is to make a model produ
 <img src="assets/readme/reel-loop.gif" alt="NingX-UITeam — the reel, playing" width="100%" />
 </a>
 
-**The reel, playing.** Install, the 32 UI skills, the twelve roles, the ten rules, the gate, and one command — rendered from the same animation engine as the engineering team repo.<br>
+**The reel, playing.** Install, the 37 skills, the twelve roles, the eleven rules, the auto-router, the production gate, and one command — rendered from the same animation engine as the engineering team repo.<br>
 <sub>[poster](assets/readme/reel-poster.png) · [animation source](assets/readme/reel.html)</sub>
 
 </div>
@@ -115,7 +115,7 @@ This repo fixes it at three layers:
 | **Skills** | `skills/*/SKILL.md` loaded on demand, with per-IDE adapters | While the work is happening |
 | **Guard** | `hooks/ui-guard.py` on `PreToolUse` | At the moment of the write |
 
-Plus twelve UI roles that own specific decisions, and seven commands that run the workflows.
+Plus twelve UI roles that own specific decisions, and eleven commands that run the workflows.
 
 Here is the same request run twice.
 
@@ -137,7 +137,7 @@ Here is the same request run twice.
 ```
 AGENTS.md                 the constitution — every skill and agent inherits it
 DESIGN-LAW.md             style directions, laws and the mixing budget
-VERSION                   1.0.0
+VERSION                   1.1.0
 
 agents/                   12 UI roles
   ui-ux-director           Design Read, dials, style direction, final verdict
@@ -153,8 +153,13 @@ agents/                   12 UI roles
   content-designer         labels, CTA copy, errors, trust, anti-slop copy
   qa-lead                  width ladder, states, keyboard, evidence, verdict
 
-skills/                   32 UI/UX, visual, motion, 3D and product-builder skills
+skills/                   37 skills — UI/UX, visual, motion, 3D, production, security, QA and router
+  ningx-ui-router          ALWAYS-ON multilingual entry router (full + all-skill digests)
   ui-ux-pro                core workflow, dials, hard gates, 100-point rubric
+  production-readiness     definition of done, CI, env, headers, production gate
+  security-audit            secrets, deps, SAST, auth/RBAC, headers, OWASP scan
+  qa-automation             test matrix, Playwright, axe, Lighthouse, audit report
+  motion-graphics           motion graphics direction, storyboard, kinetic type, export
   frontend-design          distinctive art direction and typography
   design-taste-frontend    anti-slop landing pages and redesigns
   glassmorphism            glass surfaces, fallback, reduced transparency
@@ -170,7 +175,7 @@ skills/                   32 UI/UX, visual, motion, 3D and product-builder skill
   web-artifacts-builder · vercel-react-native-skills
   Each skill ships assets/ide-adapters/ for AGENTS, CLAUDE, Copilot, Cursor, Windsurf
 
-rules/                    10 always-loaded files
+rules/                    11 always-loaded files
   design-quality.md        direction, sequence, state floor, evidence
   anti-slop.md             the banned patterns list
   typography.md            roles, scale, display, loading, fallback
@@ -180,6 +185,7 @@ rules/                    10 always-loaded files
   accessibility.md         WCAG 2.2 AA, keyboard, focus, forms, zoom
   performance.md           Core Web Vitals, images, fonts, delivery
   frontend-security.md     XSS, secrets, forms, headers, dependencies
+  production-readiness.md  definition of done, CI, env, headers, production gate
   keyword-triggers.md      keyword → skill routing, mandatory load on match
 
 hooks/
@@ -188,7 +194,7 @@ hooks/
   session-brief.py         prints the roster, skill index and keyword summary
   keyword-trigger.py       injects matching SKILL.md paths when the prompt names a keyword
 
-commands/                 7 workflows
+commands/                 11 workflows
   /pick-style              one recommendation with a reason and rejected alternatives
   /build-page              Design Read → tokens → build → states → numbers
   /audit-ui                prioritized findings + hard gates + rubric score
@@ -196,17 +202,23 @@ commands/                 7 workflows
   /fix-typography          roles, scale, wrapping, loading and fallbacks
   /review-diff             rules/skills review of changed UI files
   /ship-check              every hard gate, SHIP or DO-NOT-SHIP
+  /route-check             multilingual router + full/digest coverage check
+  /audit-security          secrets, deps, SAST, auth/RBAC, headers audit
+  /test-all                full QA matrix + production-gate report
+  /ship-production         completeness + build/tests + QA + security -> verdict
 
 references/
-  skills-index.md          all 32 skills by group with links
+  skills-index.md          all 37 skills by group with links
   keyword-triggers.md      keyword → skill map, examples, per-harness wiring
-  keyword-triggers.json    machine source read by the hooks
+  keyword-triggers.json    v2 machine map: 178 EN + 162 Hinglish + 181 Hindi keywords, bundles, every skill
+  trigger-bundles.json     domain bundles and baseline
+  digests/                 compact mandatory digest for all 37 skills
   checklists.md            copy-paste gates for every stage
 
 docs/                      install.md · harnesses.md · commands.md · faq.md
 harnesses/                 one guide per IDE / coding agent
 desktop/                   NingX-UITeam Installer — Electron app for Windows/macOS/Linux
-scripts/                   install-harnesses.py · verify.py · build-adapters.py · guard-staged.py
+scripts/                   install-harnesses.py · verify.py · build-adapters.py · build-digests.py · route-prompt.py · test-triggers.py · security-scan.py · production-gate.py · guard-staged.py
 ```
 
 <div align="center">
@@ -261,7 +273,7 @@ If you would rather click than type. One Aqua window, the same on Windows, macOS
 <img src="assets/readme/desktop.png" alt="NingX-UITeam Installer — Aqua interface" width="720" />
 </div>
 
-Four buttons — **Install**, **Update**, **Reinstall**, **Uninstall**. It clones this repo into `~/.ningx-uiteam-desktop`, copies all 32 skills into every detected harness's skill directory, writes the keyword rules into its global instructions, and registers the Claude Code plugin when the CLI is present. Update pulls from GitHub on every press and re-wires every harness.
+Four buttons — **Install**, **Update**, **Reinstall**, **Uninstall**. It clones this repo into `~/.ningx-uiteam-desktop`, copies all 37 skills into every detected harness's skill directory, writes the keyword rules into its global instructions, and registers the Claude Code plugin when the CLI is present. Update pulls from GitHub on every press and re-wires every harness.
 
 ```bash
 cd desktop
@@ -297,6 +309,35 @@ Claude Code runs `hooks/keyword-trigger.py` on every prompt and injects the matc
 <div align="center">
 <img src="assets/readme/divider.svg" alt="" width="100%" />
 </div>
+
+## Auto-router, languages and all-skill digests
+
+`skills/ningx-ui-router` is the always-on entry skill. It loads on any UI, motion, motion graphics, animation, design or production prompt and routes deterministically:
+
+```bash
+python scripts/route-prompt.py "motion graphics wala hero banao" --json
+```
+
+- **178 English · 162 Hinglish · 182 Hindi/Devanagari keywords** (50+ per language, enforced by `scripts/test-triggers.py`).
+- **Bundles:** UI baseline, motion/motion-graphics, 3D/WebGL/shader, GSAP, React Native, production & security.
+- **Baseline full-load:** `ui-ux-pro`, `frontend-design`, `design-taste-frontend`, `accessible-animation`, `60fps-animation`, `production-readiness`, `security-audit`, `qa-automation` + router.
+- **All 37 skills represented:** matched skills load full; every remaining skill's compact digest under `references/digests/` is mandatory context. Broad prompts never return empty.
+- **Harness wiring:** hook/router for Claude Code; auto-router block + keyword-rich skill descriptions for Codex, OpenCode, Cursor, Copilot, Windsurf, Antigravity, PATCH CODER and generic clients via `scripts/install-harnesses.py`.
+
+## Production and security gate
+
+No product is called production-ready without evidence:
+
+```bash
+python scripts/production-gate.py --target <project> [--url <url>] --out audit-report
+```
+
+It runs completeness (no TODO/lorem/placeholder/dead links), build/typecheck/lint/tests, `scripts/security-scan.py` (secrets, exposed files, dangerous patterns, dependency audit, live headers) and optional Playwright UI audit, then writes `audit-report.md` + `audit-report.json`.
+
+- Statuses: `PASS`, `FAIL`, `NOT VERIFIED`, `NOT APPLICABLE`.
+- Any FAIL secret, high/critical vulnerability, broken build/test, accessibility blocker, overflow or placeholder copy = **NO-SHIP**.
+- Tools unavailable -> `NOT VERIFIED`, never faked as PASS.
+- New skills: `production-readiness`, `security-audit`, `qa-automation`; new commands: `/audit-security`, `/test-all`, `/ship-production`, `/route-check`; CI template: `templates/ci/production-ci.yml`.
 
 ## Use
 
@@ -445,7 +486,7 @@ A rule never overrides the constitution. A skill never overrides a rule. An agen
 
 "Auto" means the harness reads the file from the repo root with no configuration. Per-harness setup is in [`docs/harnesses.md`](docs/harnesses.md) and [`harnesses/`](harnesses).
 
-Three things do not transfer automatically: hooks, slash commands and subagent spawning depend on the harness. Everything else — the constitution, the 32 UI skills, the rules, the agents and the per-skill IDE adapters — is portable text. The installer wires eight harness ids: `claude-code`, `codex`, `opencode`, `cursor`, `copilot`, `windsurf`, `antigravity`, `generic`.
+Three things do not transfer automatically: hooks, slash commands and subagent spawning depend on the harness. Everything else — the constitution, the 37 skills, the rules, the agents and the per-skill IDE adapters — is portable text. The installer wires eight harness ids: `claude-code`, `codex`, `opencode`, `cursor`, `copilot`, `windsurf`, `antigravity`, `generic`.
 
 <div align="center">
 <img src="assets/readme/divider.svg" alt="" width="100%" />

@@ -1,6 +1,7 @@
 ---
+
 name: shader-glsl
-description: This skill should be used when the user asks to "write a fragment shader", "make a GLSL gradient/noise/plasma background", "create an image transition (dissolve, displacement, glitch)", "add distortion or chromatic aberration", "build an SDF shape shader", "wire up a Three.js ShaderMaterial with uniforms", or "do GPU post-processing". Covers GLSL fragment shaders, noise/fbm, SDFs, domain warping, transitions, and Three.js integration.
+description: This skill should be used when the user asks to "write a fragment shader", "make a GLSL gradient/noise/plasma background", "create an image transition (dissolve, displacement, glitch)", "add distortion or chromatic aberration", "build an SDF shape shader", "wire up a Three.js ShaderMaterial with uniforms", or "do GPU post-processing". Covers GLSL fragment shaders, noise/fbm, SDFs, domain warping, transitions, and Three.js integration. TRIGGER ON - glsl, shader background, shader hero, fragment shader, vertex shader, shadertoy, raymarch, raymarching, noise shader, sdf, shader material, post-processing, chromatic aberration, shader, shader effect, shader animation.
 version: 0.1.0
 ---
 

@@ -2,16 +2,16 @@
 
 **Made by Nitin Sharma** · NingX-UITeam
 
-You are operating with **NingX-UITeam**, a senior UI/UX design team. The full constitution is `AGENTS.md` at the repository root; rules are in `rules/`; skills are in `skills/<name>/SKILL.md`; directions are in `DESIGN-LAW.md`.
+**AUTO-TRIGGER (mandatory):** On ANY UI, UX, UI/UX, design, frontend, website, web app, landing page, page, screen, component, navbar, hero, layout, typography, font, color, theme, responsive, glassmorphism, animation, motion, motion graphics, motion design, kinetic, transition, micro-interaction, scroll animation, GSAP, Framer Motion, Three.js, WebGL, shader, GLSL, particle, 3D, React Native, audit, security, production or deploy prompt — in English, Hinglish (banao, design karo, website banao, motion graphics banao, animation chahiye) or Hindi/Devanagari (वेबसाइट बनाओ, डिज़ाइन, मोशन ग्राफ़िक्स, एनिमेशन, सिक्योरिटी ऑडिट) — FIRST load `skills/ningx-ui-router/SKILL.md`. Run `python scripts/route-prompt.py "<prompt>" --json`; read every `full_skills` SKILL.md and every remaining skill digest under `references/digests/`. Every one of the 37 skills must be represented as full or digest. Never return an empty route on a UI/motion/design prompt.
 
 ## Mandatory session behavior
 
-1. Before non-trivial UI work, write a **Design Read** (page kind, audience, vibe, direction) and set `DESIGN_VARIANCE`, `MOTION_INTENSITY`, `VISUAL_DENSITY`.
-2. Scan the prompt against `references/keyword-triggers.json`. A keyword match is a mandatory skill load before writing code. UI words (`website`, `web app`, `landing page`, `ui`, `ux`, `component`, `design`, `dashboard`, `portfolio`, `hero`) load the baseline: `skills/ui-ux-pro/SKILL.md`, `skills/frontend-design/SKILL.md`, `skills/design-taste-frontend/SKILL.md`.
-3. Pick one style direction and at most one surface treatment from `DESIGN-LAW.md`. Name both. Never mix three+ styles.
-4. Audit existing UI first. Preserve URLs, primary nav labels, form field names/order, analytics hooks and legal copy unless explicitly approved.
-5. Build tokens before components. Implement default, hover, focus-visible, active, disabled, loading, error, success and empty states where applicable.
-6. Verify before claiming done: keyboard, focus, contrast, 320-1440px widths, 200% zoom, reduced motion/transparency, console errors, image/font loading and performance plausibility.
+1. **Auto-router first.** Load the router + matched full skills + all-skill digests before writing code. UI baseline full-load: `ui-ux-pro`, `frontend-design`, `design-taste-frontend`, `accessible-animation`, `60fps-animation`, `production-readiness`, `security-audit`, `qa-automation`.
+2. **Design Read + dials** before non-trivial UI work. Pick one structural style + at most one surface treatment from `DESIGN-LAW.md`.
+3. **Audit existing UI first.** Preserve URLs, primary nav labels, form field names/order, analytics hooks and legal copy unless explicitly approved.
+4. **Build tokens before components.** Cover default, hover, focus-visible, active, disabled, loading, error, success and empty states. Real content only — no TODO/lorem/placeholder/dead `href="#"`.
+5. **Production contract.** Before any done/production-ready/shipped claim, run `python scripts/production-gate.py --target <project> [--url <url>] --out audit-report` (or its manual checklist) and the security audit. Every required gate must be PASS; FAIL or NOT VERIFIED = no ship claim. Full security scanning is mandatory.
+6. **Verify** keyboard, focus, contrast, 320–1440px widths, 200% zoom, reduced motion/transparency, console errors, performance. Report `Changed / Verified / Left` with gate status.
 
 ## Ten non-negotiables
 
@@ -25,9 +25,3 @@ You are operating with **NingX-UITeam**, a senior UI/UX design team. The full co
 8. No emoji as icons in serious UI.
 9. No banned marketing phrases, placeholder brands or lorem ipsum.
 10. No claim of "done" without a check.
-
-## Report shape
-
-`Changed: <files>`  
-`Verified: <command + result>`  
-`Left: <what is not done, and why>`

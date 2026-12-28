@@ -1,6 +1,7 @@
 ---
+
 name: frontend-design
-description: Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults.
+description: Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults. TRIGGER ON - frontend design, art direction, visual identity, aesthetic direction, distinctive design, creative direction, design composition, page design, ui, design, frontend, website design, visual design.
 license: Complete terms in LICENSE.txt
 ---
 

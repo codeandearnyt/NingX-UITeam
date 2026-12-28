@@ -160,6 +160,13 @@ These are hard limits, checked by `hooks/ui-guard.py` and review. See `rules/` f
 - Security headers: CSP, HSTS, nosniff, referrer policy, frame denial, permissions policy.
 - See `rules/frontend-security.md`.
 
+### 5.10 Production Gate
+- Any request that builds or changes a product is not done until the production gate passes.
+- Run `python scripts/production-gate.py --target <project> [--url <url>] --out audit-report` when available, or execute its manual checklist.
+- Gate statuses: PASS, FAIL, NOT VERIFIED, NOT APPLICABLE. Any FAIL or required NOT VERIFIED blocks "done"/"production ready"/"shipped" claims.
+- Required gates: completeness (no TODO/lorem/placeholder/dead links), build/typecheck/lint/tests, UI/a11y audit, performance budgets, security scan (secrets/dependencies/SAST/OWASP/headers), env/config/docs.
+- Any secret or high/critical vulnerability = NO-SHIP. See `skills/production-readiness/SKILL.md`, `skills/security-audit/SKILL.md`, `skills/qa-automation/SKILL.md` and `rules/production-readiness.md`.
+
 ---
 
 ## 6. Anti-Slop
@@ -231,19 +238,19 @@ Assume when the brief is buildable. Ask only when two readings produce different
 
 ---
 
-## 8. Keyword Triggers — the prompt decides the load
+## 8. Auto-Router and Keyword Triggers — the prompt decides the load
 
-Every skill in `skills/` carries keywords in `references/keyword-triggers.json`. Before the first line of code, scan the user's prompt against that map.
+Every skill is registered in `references/keyword-triggers.json` (v2). The always-on entry is `skills/ningx-ui-router/SKILL.md`.
 
-- **A keyword match is a mandatory load.** The prompt contains a keyword -> load that `SKILL.md` in the same turn. Not optional, not deferred.
-- **UI words load the baseline.** `website`, `web app`, `landing page`, `frontend`, `ui`, `ux`, `component`, `dashboard`, `portfolio`, `hero section`, `design` -> load `ui-ux-pro`, `frontend-design`, `design-taste-frontend`.
-- **A style keyword loads that exact skill.** `glassmorphism` -> `glassmorphism`; `60fps` -> `60fps-animation`; `reduced motion` -> `accessible-animation`; `shader` / `glsl` -> `shader-glsl`; `scroll-scrubbed` -> `scroll-world`; `gsap scroll` -> `gsap-scrolltrigger`; `react native` -> `vercel-react-native-skills`.
-- **Multiple matches load multiple skills.** If several style keywords match, choose at most two styles for the page and name them.
-- **Matching is loose on purpose.** Case-insensitive; plurals/derivatives count; separators optional (`glass-ui` = `glass ui` = `glassui`, `60 fps` = `60fps`). Any skill hit also loads the UI baseline.
-- **Claude Code automates this.** `hooks/keyword-trigger.py` runs on `UserPromptSubmit` and injects matched `SKILL.md` paths. Every other harness follows this map from `AGENTS.md` and `rules/keyword-triggers.md`.
-- **Installer wiring.** `scripts/install-harnesses.py` copies all 32 skills and a managed instruction block into every supported harness.
-
----
+- **A keyword match is a mandatory load.** The prompt contains a keyword -> load the router and every matched skill in the same turn. Not optional.
+- **Multilingual by default.** `references/keyword-triggers.json` carries **178 English + 162 Hinglish + 182 Hindi/Devanagari** keywords (50+ per language required, enforced by `scripts/test-triggers.py`). `ek UI banao`, `motion graphics wala hero banao`, `3d hero with shader`, `वेबसाइट बनाओ` and `मोशन ग्राफ़िक्स` all route.
+- **Router CLI:** `python scripts/route-prompt.py "<prompt>" --json` returns matched languages, bundles, `full_skills` and `digest_skills`.
+- **Tiers:** baseline full-load (`ui-ux-pro`, `frontend-design`, `design-taste-frontend`, `accessible-animation`, `60fps-animation`, `production-readiness`, `security-audit`, `qa-automation`) + matched domain bundles (motion, 3D/shader, GSAP, React Native, production) + direct skills; **every remaining skill's digest under `references/digests/` is mandatory context**. All 37 skills must be represented as full or digest.
+- **UI/motion/design prompts never return empty.** Baseline + router + all remaining digests always load when any language keyword matches.
+- **Production pack is baseline.** UI prompts carry production-readiness, security-audit and qa-automation; running the production gate is mandatory before any done/production-ready claim.
+- **Claude Code** runs `hooks/keyword-trigger.py` on `UserPromptSubmit` (delegates to `hooks/router_core.py`). The installer writes the same auto-router contract into every supported harness; `ningx-ui-router` itself is keyword-rich for skill discovery in any Agent Skills client (Cursor, Copilot, Codex, OpenCode, PATCH CODER, Windsurf, Antigravity).
+- **Installer wiring.** `scripts/install-harnesses.py` copies all 37 skills and the managed auto-router instruction block into every supported harness; `--harness patch-coder` targets the PATCH CODER / Agent Skills catalog.
+- **Evals:** `evals/trigger-cases.json` + `scripts/test-triggers.py` cover English, Hinglish and Hindi; `scripts/verify.py` runs them in CI.
 
 ## 9. Enforcement
 
@@ -251,7 +258,7 @@ The repository does not trust the model to remember. It uses three layers.
 
 1. **Rules** (`rules/*.md`) — always-loaded constraints. Short and absolute.
 2. **Skills** (`skills/*/SKILL.md`) — on-demand depth with checklists, plus per-IDE adapters.
-3. **Hooks** (`hooks/`) — format/quality guard, keyword routing and session brief. `ui-guard.py` blocks mechanical hard violations before write.
+3. **Hooks** (`hooks/`) — auto-router (`keyword-trigger.py` + `router_core.py`), session brief, write-time UI guard (`ui-guard.py`) and production gate (`scripts/production-gate.py` + `security-scan.py`).
 
 If a hook blocks you, fix the cause. Never edit the hook to pass.
 

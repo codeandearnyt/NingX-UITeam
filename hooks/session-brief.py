@@ -29,10 +29,14 @@ def main() -> int:
     if base:
         lines.append(f"UI baseline: {', '.join(base.get('skills', []))}")
     skills = data.get("skills", [])
+    langs = data.get("languages", {})
+    if langs:
+        lines.append("Trigger languages: " + ", ".join(f"{k}={len(v)}" for k, v in langs.items()) + " (50+ each required)")
     lines.append(f"Skills ({len(skills)}): " + ", ".join(s.get("name", "?") for s in skills))
     lines.append("")
-    lines.append("Keyword triggers: scan the prompt against references/keyword-triggers.json. A match is a mandatory skill load before code.")
+    lines.append("AUTO-ROUTER: load skills/ningx-ui-router/SKILL.md first. Run `python scripts/route-prompt.py \"<prompt>\" --json`; read every full_skills SKILL.md and every digest_skills file. Every skill must be represented.")
     lines.append("Before non-trivial UI work: state Design Read + dials, pick one structural + at most one surface style, follow AGENTS.md / DESIGN-LAW.md / rules/*.md.")
+    lines.append("PRODUCTION GATE: `python scripts/production-gate.py --target <project> --out audit-report`. No done/production-ready claim on FAIL or NOT VERIFIED.")
     lines.append("Never claim done without checks: widths 320-1440, keyboard/focus, contrast, reduced motion, console, performance.")
     lines.append("")
     sys.stdout.write("\n".join(lines))

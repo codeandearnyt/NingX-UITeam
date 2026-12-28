@@ -1,6 +1,7 @@
 ---
+
 name: vercel-react-native-skills
-description:
+description:  TRIGGER ON - react native, react-native, expo, mobile ui, native app, flatlist, react native performance, mobile interface.
   React Native and Expo best practices for building performant mobile apps. Use
   when building React Native components, optimizing list performance,
   implementing animations, or working with native modules. Triggers on tasks

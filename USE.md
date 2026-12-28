@@ -14,8 +14,8 @@ A complete manual. Read top to bottom the first time; afterward jump to the sect
 3. [Install — every harness with one command](#3-install--every-harness-with-one-command)
 4. [Install — each IDE / coding agent](#4-install--each-ide--coding-agent)
 5. [First build, step by step](#5-first-build-step-by-step)
-6. [The 32 skills](#6-the-32-skills)
-7. [The seven commands](#7-the-seven-commands)
+6. [The 37 skills](#6-the-37-skills)
+7. [The eleven commands](#7-the-seven-commands)
 8. [The twelve roles](#8-the-twelve-roles)
 9. [The rules and the guard](#9-the-rules-and-the-guard)
 10. [Worked examples](#10-worked-examples)
@@ -39,6 +39,16 @@ NingX-UITeam fixes it in layers:
 | **Roles + commands** (`agents/`, `commands/`) | Own decisions and run repeatable workflows | Throughout the task |
 
 **Mandatory trigger rule:** if the prompt contains a keyword from the map, load that skill before the first line of code. UI words (`website`, `ui`, `ux`, `landing page`, `component`, `design`) load the baseline: `ui-ux-pro`, `frontend-design`, `design-taste-frontend`.
+
+
+### Auto-router and production gate (v1.1)
+
+- **Router skill:** `skills/ningx-ui-router/SKILL.md` — always-on entry; loads on English, Hinglish and Hindi UI/motion/motion-graphics/animation/design prompts.
+- **Router CLI:** `python scripts/route-prompt.py "<prompt>" --json` → matched languages/bundles, `full_skills`, `digest_skills` (full + digest = all 37 skills).
+- **Keyword coverage:** 178 English, 162 Hinglish, 182 Hindi/Devanagari (50+ per language, tested by `scripts/test-triggers.py`).
+- **Baseline full-load:** `ui-ux-pro`, `frontend-design`, `design-taste-frontend`, `accessible-animation`, `60fps-animation`, `production-readiness`, `security-audit`, `qa-automation`.
+- **All-skill digests:** every remaining skill has `references/digests/<name>.md`; the router requires reading them so all skills contribute without full context blow-up.
+- **Production gate:** run `python scripts/production-gate.py --target <project> [--url <url>] --out audit-report`; `PASS` required before any done/production-ready claim. `FAIL` or required `NOT VERIFIED` = no ship.
 
 ---
 
@@ -77,7 +87,7 @@ claude plugin update ningx-uiteam@ningx-ui
 
 ## 3. Install — every harness with one command
 
-The Python installer copies all 32 skill folders and writes a managed instruction block into every target harness. It never modifies unrelated files. Use `--dry-run` first; use `--home` / `--project-dir` with a throwaway path for testing.
+The Python installer copies all 37 skill folders and writes a managed instruction block into every target harness. It never modifies unrelated files. Use `--dry-run` first; use `--home` / `--project-dir` with a throwaway path for testing.
 
 ```bash
 python scripts/install-harnesses.py --harness all --scope global --dry-run
@@ -156,11 +166,13 @@ Full matrix: [`docs/harnesses.md`](docs/harnesses.md).
 
 ---
 
-## 6. The 32 skills
+## 6. The 37 skills
 
 Full index with descriptions: [`references/skills-index.md`](references/skills-index.md).
 
-- **Core UI/UX:** `ui-ux-pro`, `frontend-design`, `design-taste-frontend`, `glassmorphism`
+- **Router & core:** `ningx-ui-router`, `ui-ux-pro`, `frontend-design`, `design-taste-frontend`, `glassmorphism`
+- **Production & quality:** `production-readiness`, `security-audit`, `qa-automation`
+- **Motion graphics:** `motion-graphics`
 - **Visual:** `color-motion`, `kinetic-typography`, `svg-animation`, `logo-animation`, `isometric-animation`, `scroll-world`
 - **Motion:** `60fps-animation`, `accessible-animation`, `animation-principles`, `micro-interaction`, `motion-framer`, `motion-background`, `page-transition-animation`, `brand-motion-guidelines`, `particle-system`
 - **3D / shaders:** `threejs-animation`, `shader-glsl`
@@ -174,7 +186,7 @@ Each skill folder includes:
 
 ---
 
-## 7. The seven commands
+## 7. The eleven commands
 
 | Command | What it does |
 |---|---|
@@ -198,10 +210,10 @@ Each file in `agents/` defines mandate, operating rules and handoff. Roles own l
 
 ## 9. The rules and the guard
 
-Rules in `rules/`: `design-quality.md`, `anti-slop.md`, `typography.md`, `color-material.md`, `layout-responsive.md`, `motion.md`, `accessibility.md`, `performance.md`, `frontend-security.md`, `keyword-triggers.md`.
+Rules in `rules/`: `design-quality.md`, `anti-slop.md`, `typography.md`, `color-material.md`, `layout-responsive.md`, `motion.md`, `accessibility.md`, `performance.md`, `frontend-security.md`, `production-readiness.md`, `keyword-triggers.md`.
 
 Hooks in `hooks/`:
-- `keyword-trigger.py` — Claude Code `UserPromptSubmit`: prints matched skill paths. Test: `echo '{"prompt":"glassmorphism landing page with 60fps"}' | python hooks/keyword-trigger.py`
+- `keyword-trigger.py` + `router_core.py` — Claude Code `UserPromptSubmit`: routes multilingual prompts via bundles to full skills + all-skill digests. Test: `python scripts/route-prompt.py "motion graphics wala hero banao" --json`
 - `ui-guard.py` — Claude Code `PreToolUse` and standalone pre-commit guard. Test: `echo '{"tool_input":{"file_path":"a.html","content":"<img src=x>"}}' | python hooks/ui-guard.py` → exit 2.
 - `session-brief.py` — `SessionStart`: prints roster + skill index.
 
@@ -245,8 +257,10 @@ Loads: baseline; uses a11y checklist; fixes cause in tokens/primitives; verifies
 ## 11. Verify and troubleshoot
 
 ```bash
-python scripts/verify.py
-node --version   # only needed for JS-based QA scripts in skills
+python scripts/verify.py          # includes trigger evals, router, guard, production-gate fixtures, installer
+python scripts/test-triggers.py   # 50+ keyword/language + route coverage checks
+python scripts/route-prompt.py "ek UI banao" --json
+python scripts/production-gate.py --target <project> --out audit-report
 ```
 
 - **Skills not loading?** Check `references/keyword-triggers.json` has the keyword, or point the agent at the SKILL.md path directly. In Claude Code, run `/hooks` or verify plugin install.
@@ -258,7 +272,9 @@ node --version   # only needed for JS-based QA scripts in skills
 
 ## 12. Customising for your team
 
-- Add a skill: create `skills/<name>/SKILL.md`, add keywords to `references/keyword-triggers.json`, run `python scripts/build-adapters.py` to regenerate adapters/index/maps.
+- Add a skill: create `skills/<name>/SKILL.md`, add keywords to `references/keyword-triggers.json` (bundle + language coverage), run `python scripts/build-adapters.py` and `python scripts/build-digests.py`, add a case to `evals/trigger-cases.json`, then verify.
+- Add a trigger keyword: edit `references/keyword-triggers.json` under `languages`/`bundles`/skill `keywords`, regenerate, and run `scripts/test-triggers.py`.
+- Add a harness: update `scripts/install-harnesses.py`, add `harnesses/<id>.md`, verify with throwaway HOME/project.
 - Add a role: `agents/<role>.md` with frontmatter `name`, `description`, `model`, `tools`; add to `AGENTS.md` and `hooks/session-brief.py`.
 - Change a rule: edit `rules/*.md`; keep `AGENTS.md` precedence intact.
 - Add a harness: update `scripts/install-harnesses.py` `HARNESSES` and create `harnesses/<id>.md`; add root adapter if needed.

@@ -68,6 +68,11 @@ HARNESSES = {
         "global": {"skills": ["~/.agents/skills"], "instructions": [("~/.agents/AGENTS.md", "block")]},
         "project": {"skills": [".agents/skills"], "instructions": [("AGENTS.md", "block")]},
     },
+    "patch-coder": {
+        "label": "PATCH CODER / Agent Skills catalog",
+        "global": {"skills": ["~/.agents/skills"], "instructions": [("~/.agents/AGENTS.md", "block")]},
+        "project": {"skills": [".agents/skills"], "instructions": [("AGENTS.md", "block")]},
+    },
 }
 
 
@@ -93,6 +98,7 @@ def managed_block(target_skill_dirs):
         f"NingX-UITeam skills installed at: {skill_paths}",
         "",
         "You are operating with NingX-UITeam, a senior UI/UX design team.",
+        "AUTO-TRIGGER: load `ningx-ui-router` first on every UI/motion/design/motion-graphics/website/component prompt, or run `python scripts/route-prompt.py \"<prompt>\" --json`.",
         "Read the constitution and rules before UI work:",
         f"- {repo}/AGENTS.md",
         f"- {repo}/DESIGN-LAW.md",
@@ -100,12 +106,13 @@ def managed_block(target_skill_dirs):
         f"- Keyword routing: {repo}/references/keyword-triggers.json",
         "",
         "Mandatory behavior:",
-        "1. Scan the prompt keywords. A match is a mandatory load before writing code; load the matching SKILL.md file(s) from the skills directory above.",
-        "2. Any UI/web keyword also loads the baseline: ui-ux-pro, frontend-design, design-taste-frontend.",
+        "1. Scan the prompt keywords (English, Hinglish, Hindi/Devanagari - 50+ each). A match is a mandatory load before writing code; load the router + every full_skills path and read every remaining skill digest.",
+        "2. Any UI/web keyword also loads the baseline: ui-ux-pro, frontend-design, design-taste-frontend, accessible-animation, 60fps-animation, production-readiness, security-audit, qa-automation.",
         "3. Before non-trivial UI work, state a Design Read and set DESIGN_VARIANCE / MOTION_INTENSITY / VISUAL_DENSITY. Pick one structural style + at most one surface style from DESIGN-LAW.md.",
         "4. Audit existing UI before changing it; preserve URLs, nav labels, form field names/order, analytics hooks and legal copy unless approved.",
         "5. Ten non-negotiables: tokens not hex in components; no outline:none without replacement; alt on every image; no transition:all; reduced-motion handling; labels on every input; max two style treatments; no emoji icons in serious UI; no placeholder/banned copy; no done-claim without a check.",
-        "6. Verify: keyboard, focus, contrast, 320-1440 widths, 200% zoom, reduced motion/transparency, console, performance. Report Changed / Verified / Left.",
+        "6. Production contract: implement full scope, all states, real content. Run `python scripts/production-gate.py --target <project> --out audit-report` (or its manual checklist) before saying done/production-ready. Gate FAIL or NOT VERIFIED = no ship.",
+        "7. Verify: keyboard, focus, contrast, 320-1440 widths, 200% zoom, reduced motion/transparency, console, performance. Report Changed / Verified / Left.",
         END,
     ])
 

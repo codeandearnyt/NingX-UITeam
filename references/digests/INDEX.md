@@ -1,0 +1,41 @@
+# All-Skills Digests
+
+Compact mandatory rules for every NingX-UITeam skill. The router full-loads matched skills and requires these digests for all remaining skills so every skill contributes without blowing context.
+
+- [`60fps-animation`](60fps-animation.md) — Performant Web Animation
+- [`accessible-animation`](accessible-animation.md) — Accessible Animation (Reduced Motion, Tiered)
+- [`animation-principles`](animation-principles.md) — Motion Principles
+- [`brand-motion-guidelines`](brand-motion-guidelines.md) — Brand Motion Guidelines
+- [`color-motion`](color-motion.md) — Color in Motion
+- [`design-taste-frontend`](design-taste-frontend.md) — tasteskill: Anti-Slop Frontend Skill
+- [`frontend-design`](frontend-design.md) — Frontend Design
+- [`glassmorphism`](glassmorphism.md) — Glassmorphism (Frosted & Liquid Glass)
+- [`gsap-core`](gsap-core.md) — GSAP Core
+- [`gsap-frameworks`](gsap-frameworks.md) — GSAP with Vue, Svelte, and Other Frameworks
+- [`gsap-performance`](gsap-performance.md) — GSAP Performance
+- [`gsap-plugins`](gsap-plugins.md) — GSAP Plugins
+- [`gsap-react`](gsap-react.md) — GSAP with React
+- [`gsap-scrolltrigger`](gsap-scrolltrigger.md) — GSAP ScrollTrigger
+- [`gsap-timeline`](gsap-timeline.md) — GSAP Timeline
+- [`gsap-utils`](gsap-utils.md) — gsap.utils
+- [`gsap-web`](gsap-web.md) — GSAP for the Web
+- [`isometric-animation`](isometric-animation.md) — Isometric (2.5D) Animation
+- [`kinetic-typography`](kinetic-typography.md) — Typography in Motion
+- [`logo-animation`](logo-animation.md) — Logo Animation
+- [`micro-interaction`](micro-interaction.md) — Micro-interactions (UI Motion)
+- [`motion-background`](motion-background.md) — Motion Background
+- [`motion-framer`](motion-framer.md) — Motion & Framer Motion
+- [`motion-graphics`](motion-graphics.md) — Motion Graphics
+- [`ningx-ui-router`](ningx-ui-router.md) — NingX-UITeam Router — Always-On Entry
+- [`page-transition-animation`](page-transition-animation.md) — Page Transition Animation (Next.js App Router)
+- [`particle-system`](particle-system.md) — Particle System
+- [`production-readiness`](production-readiness.md) — Production Readiness
+- [`qa-automation`](qa-automation.md) — QA Automation
+- [`scroll-world`](scroll-world.md) — scroll-world
+- [`security-audit`](security-audit.md) — Security Audit
+- [`shader-glsl`](shader-glsl.md) — Shader / GLSL
+- [`svg-animation`](svg-animation.md) — SVG Animation
+- [`threejs-animation`](threejs-animation.md) — Three.js Motion (3D / WebGL)
+- [`ui-ux-pro`](ui-ux-pro.md) — UI/UX Pro
+- [`vercel-react-native-skills`](vercel-react-native-skills.md) — React Native Skills
+- [`web-artifacts-builder`](web-artifacts-builder.md) — Web Artifacts Builder

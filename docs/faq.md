@@ -1,7 +1,7 @@
 # FAQ
 
 ### Is this a copy of NingX-EnggTeam?
-It follows the same repository format, but is the UI-focused team. Its 32 skills are the UI/UX, visual, motion, 3D and product-builder library, not the engineering skills. The engineering team's 24 UI-type skills are not reused.
+It follows the same repository format, but is the UI-focused team. Its 37 skills are the UI/UX, visual, motion, 3D and product-builder library, not the engineering skills. The engineering team's 24 UI-type skills are not reused.
 
 ### Where do skills come from?
 From the local skill library (read-only), copied into `skills/` with per-IDE adapters generated in `assets/ide-adapters/`. Original skill files and licenses are preserved.
@@ -23,3 +23,9 @@ Create `skills/<name>/SKILL.md`, add keywords to `references/keyword-triggers.js
 
 ### License?
 Attribution & No-Rebranding, private repository. Third-party skills remain under their original licenses where present.
+
+### Skills trigger nahi ho rahe the — ab kya badla?
+`skills/ningx-ui-router` always-on entry hai; `references/keyword-triggers.json` v2 mein 178 English + 162 Hinglish + 182 Hindi keywords, bundles (motion, 3D/shader, GSAP, mobile, production) aur all-skill digests hain. `hooks/keyword-trigger.py` + `scripts/route-prompt.py` same route dete hain; `scripts/test-triggers.py` regression suite hai. Installer har supported harness mein auto-router block + keyword-rich skill descriptions install karta hai.
+
+### Production ready kaise prove hota hai?
+`python scripts/production-gate.py --target <project> [--url <url>] --out audit-report` — completeness, build/tests, security scan aur UI audit (Playwright available ho toh). `audit-report.md/json` mein per-gate PASS/FAIL/NOT VERIFIED evidence. FAIL ya required NOT VERIFIED par production-ready claim allowed nahi.

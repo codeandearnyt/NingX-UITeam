@@ -6,6 +6,31 @@ All notable changes to NingX-UITeam. Format follows [Keep a Changelog](https://k
 
 ---
 
+## [1.1.0] — 2026-12-28
+
+### Added
+
+- **Always-on auto-router** `skills/ningx-ui-router/SKILL.md` with broad multilingual triggers and mandatory routing tiers.
+- **Trigger map v2** (`references/keyword-triggers.json` + `references/trigger-bundles.json`): **178 English, 162 Hinglish, 182 Hindi/Devanagari keywords** (50+ per language required and tested), bundles for motion/motion-graphics, 3D/WebGL/shader, GSAP, React Native and production/security.
+- **All-skill digests** (`references/digests/*.md`): every one of the 37 skills is represented — matched skills full-load, all remaining skills contribute compact mandatory digests. UI/motion/design prompts never route empty.
+- **New skills:** `ningx-ui-router`, `production-readiness`, `security-audit`, `qa-automation`, `motion-graphics` (32 → 37 skills).
+- **New scripts:** `scripts/route-prompt.py` (deterministic CLI router for any harness/CI), `scripts/test-triggers.py` + `evals/trigger-cases.json` (trigger regression suite), `scripts/security-scan.py` (secrets, exposed files, dangerous patterns, dependency audit, live headers), `scripts/production-gate.py` (completeness, build/tests, security, optional UI audit → `audit-report.md/json`), `scripts/build-digests.py`.
+- **New commands:** `/route-check`, `/audit-security`, `/test-all`, `/ship-production` (7 → 11 workflows).
+- **New rule:** `rules/production-readiness.md` (10 → 11 always-loaded rule files); `hooks/ui-guard.py` adds `SEC-EVAL` dynamic code execution block; `hooks/router_core.py` shared routing engine.
+- **Harness wiring:** installer adds `patch-coder` target (9 harness ids) and writes the auto-router + production-gate contract; every skill's `SKILL.md` description now carries trigger keywords for Agent Skills discovery; adapters regenerated.
+- **CI template:** `templates/ci/production-ci.yml` (lint/typecheck/tests/build, npm audit, gitleaks, Semgrep, production gate, audit artifact upload).
+- **Docs:** README/USE/docs updated with auto-router, language counts, bundles, digests, production/security gate and new commands; README animated banners and reel GIF/poster regenerated with 37-skill declarations.
+- **Desktop installer 1.1.0:** recognizes all 37 skills including router/production/security/QA/motion-graphics; app tagline 37 skills; rebuild and release v1.1.0.
+
+### Verified
+
+- `python scripts/test-triggers.py` — 151+ checks, all languages >=50 keywords, all skills represented, English/Hinglish/Hindi prompts route correctly.
+- `python scripts/verify.py` — 458+ checks (structure, skills, digests, router, guard, production-gate fixtures, installer on throwaway HOME/project).
+- Production gate: hardened fixture PASS; vulnerable fixture (secret + eval + placeholder copy) FAIL.
+- Desktop typecheck/build/smoke/selftest pass; CI publishes Windows/macOS/Linux installers.
+
+---
+
 ## [1.0.0] — 2026-12-28
 
 ### Added

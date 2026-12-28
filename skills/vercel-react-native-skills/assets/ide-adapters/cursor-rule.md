@@ -1,5 +1,5 @@
 ---
-description: MANDATORY TRIGGER - activate whenever the prompt contains: react native, react-native, expo, mobile ui, native app, flatlist, react native performance, mobile interface. React Native Skills skill.
+description: MANDATORY TRIGGER - activate whenever the prompt contains: react native, react-native, expo, mobile ui, native app, flatlist, react native performance, mobile interface. TRIGGER ON - react native, react-native, expo, mobile ui, native app, flatlist, react native performance, mobile interface.
 globs: ["**/*.html", "**/*.css", "**/*.scss", "**/*.js", "**/*.jsx", "**/*.ts", "**/*.tsx", "**/*.vue", "**/*.svelte"]
 alwaysApply: false
 ---
@@ -13,7 +13,7 @@ alwaysApply: false
 
 ## What this skill does
 
-React Native Skills skill.
+TRIGGER ON - react native, react-native, expo, mobile ui, native app, flatlist, react native performance, mobile interface.
 
 ## Working contract
 

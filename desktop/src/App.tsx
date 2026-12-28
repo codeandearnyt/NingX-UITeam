@@ -118,7 +118,7 @@ export default function App() {
           <div>
             <h1 className="hero__name">NingX-UITeam</h1>
             <p className="hero__tag">
-              Senior UI/UX Design Team · 32 skills · 12 roles
+              Senior UI/UX Design Team · 37 skills · 12 roles
             </p>
 
             <div className="hero__meta">
@@ -136,7 +136,7 @@ export default function App() {
             </div>
           </div>
 
-          <span className="chip chip--mute">app v{status?.appVersion ?? "1.0.0"}</span>
+          <span className="chip chip--mute">app v{status?.appVersion ?? "1.1.0"}</span>
         </section>
 
         {status && !status.gitFound ? (
