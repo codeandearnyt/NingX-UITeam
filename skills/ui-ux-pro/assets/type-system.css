@@ -1,0 +1,114 @@
+/* ==========================================================================
+   ui-ux-pro · starter type system
+   Use as a scaffold. Replace the example families with self-hosted WOFF2 files.
+   The role classes are optional; the tokens are the source of truth.
+   ========================================================================== */
+
+:root {
+  /* Example roles: distinctive display sans + humanist body + technical mono. */
+  --font-display: "Sora", "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-body: "Manrope", "SF Pro Text", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-serif: "Instrument Serif", Georgia, "Times New Roman", serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+
+  /* Fluid type scale. Ratios are approximate; tune to the brief and test at 320px. */
+  --text-2xs: clamp(0.6875rem, 0.66rem + 0.12vw, 0.75rem);
+  --text-xs: clamp(0.75rem, 0.72rem + 0.15vw, 0.8125rem);
+  --text-sm: clamp(0.875rem, 0.84rem + 0.18vw, 0.9375rem);
+  --text-base: clamp(1rem, 0.96rem + 0.2vw, 1.0625rem);
+  --text-lg: clamp(1.125rem, 1.06rem + 0.32vw, 1.25rem);
+  --text-xl: clamp(1.25rem, 1.12rem + 0.6vw, 1.5rem);
+  --text-2xl: clamp(1.5rem, 1.3rem + 1vw, 2rem);
+  --text-3xl: clamp(1.875rem, 1.55rem + 1.6vw, 2.75rem);
+  --text-4xl: clamp(2.25rem, 1.7rem + 2.6vw, 3.75rem);
+  --text-display: clamp(2.75rem, 1.85rem + 4.2vw, 5.5rem);
+
+  --leading-none: 1;
+  --leading-tight: 1.08;
+  --leading-snug: 1.22;
+  --leading-normal: 1.55;
+  --leading-relaxed: 1.65;
+
+  --tracking-tight: -0.04em;
+  --tracking-display: -0.025em;
+  --tracking-snug: -0.01em;
+  --tracking-normal: 0;
+  --tracking-label: 0.08em;
+
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+  --weight-heavy: 800;
+
+  --measure: 65ch;
+  --measure-tight: 46ch;
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  line-height: var(--leading-normal);
+  font-kerning: normal;
+  font-optical-sizing: auto;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: var(--weight-bold);
+  line-height: var(--leading-tight);
+  letter-spacing: var(--tracking-display);
+  text-wrap: balance;
+}
+
+p { margin: 0; text-wrap: pretty; }
+
+/* Role utilities. Prefer component classes in app code; these are quick handles. */
+.u-display {
+  font-family: var(--font-display);
+  font-size: var(--text-display);
+  font-weight: var(--weight-heavy);
+  line-height: var(--leading-tight);
+  letter-spacing: var(--tracking-tight);
+  text-wrap: balance;
+}
+.u-h1 { font-family: var(--font-display); font-size: var(--text-4xl); font-weight: var(--weight-bold); line-height: var(--leading-tight); letter-spacing: var(--tracking-tight); text-wrap: balance; }
+.u-h2 { font-family: var(--font-display); font-size: var(--text-3xl); font-weight: var(--weight-bold); line-height: var(--leading-tight); letter-spacing: var(--tracking-display); text-wrap: balance; }
+.u-h3 { font-family: var(--font-display); font-size: var(--text-2xl); font-weight: var(--weight-semibold); line-height: var(--leading-snug); letter-spacing: var(--tracking-snug); text-wrap: balance; }
+.u-h4 { font-family: var(--font-display); font-size: var(--text-xl); font-weight: var(--weight-semibold); line-height: var(--leading-snug); }
+.u-lead { font-size: var(--text-lg); line-height: var(--leading-relaxed); color: var(--text-secondary, inherit); max-width: var(--measure); text-wrap: pretty; }
+.u-body { font-size: var(--text-base); line-height: var(--leading-normal); max-width: var(--measure); }
+.u-small { font-size: var(--text-sm); line-height: 1.5; }
+.u-caption { font-size: var(--text-xs); line-height: 1.45; color: var(--text-muted, inherit); }
+.u-label { font-family: var(--font-mono); font-size: var(--text-xs); font-weight: var(--weight-semibold); letter-spacing: var(--tracking-label); text-transform: uppercase; }
+.u-mono { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+.u-numeric { font-variant-numeric: tabular-nums lining-nums; font-feature-settings: "tnum" 1, "lnum" 1; }
+.u-measure { max-width: var(--measure); }
+.u-measure-tight { max-width: var(--measure-tight); }
+
+/* Serif accent only when the brief justifies an editorial / luxury voice. */
+.u-serif { font-family: var(--font-serif); font-style: italic; font-weight: 400; letter-spacing: -0.01em; }
+
+/* Display italic needs breathing room for descenders (y g j p q). */
+.u-italic-safe { line-height: 1.1; padding-bottom: 0.08em; }
+
+/* Example fallback metrics. Pair with a local fallback and tune against the webfont. */
+/*
+@font-face {
+  font-family: "Manrope Fallback";
+  src: local("Arial"), local("Helvetica");
+  size-adjust: 105%;
+  ascent-override: 92%;
+  descent-override: 24%;
+  line-gap-override: 0%;
+}
+*/
+
+@media (max-width: 480px) {
+  :root {
+    --measure: 100%;
+    --tracking-tight: -0.025em;
+  }
+  .u-display { line-height: 1.06; }
+}

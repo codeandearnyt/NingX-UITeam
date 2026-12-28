@@ -1,0 +1,91 @@
+/* ==========================================================================
+   ui-ux-pro · starter motion tokens
+   Motion must communicate hierarchy, feedback, storytelling or state change.
+   Animate transform and opacity only; keep loops pausable and reduced-motion safe.
+   ========================================================================== */
+
+:root {
+  /* Duration bands. */
+  --duration-instant: 80ms;   /* color / press feedback */
+  --duration-fast: 160ms;     /* micro interactions */
+  --duration-normal: 280ms;   /* component transitions */
+  --duration-slow: 420ms;     /* larger entrances */
+  --duration-hero: 800ms;     /* one orchestrated page moment, max */
+
+  /* Easing tokens. */
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in: cubic-bezier(0.55, 0.06, 0.68, 0.19);
+  --ease-spring: cubic-bezier(0.22, 1.12, 0.36, 1);
+  --ease-linear: linear;
+
+  /* Small travel distances. Avoid large slides across the viewport. */
+  --motion-distance-sm: 8px;
+  --motion-distance-md: 16px;
+  --motion-distance-lg: 24px;
+
+  --stagger-step: 48ms;
+}
+
+/* Standard interactive transition. */
+.ui-transition {
+  transition: opacity var(--duration-normal) var(--ease-out), transform var(--duration-normal) var(--ease-out), color var(--duration-fast) var(--ease-standard), background-color var(--duration-fast) var(--ease-standard), border-color var(--duration-fast) var(--ease-standard);
+}
+
+/* Tactile press: tiny scale, no layout shift. */
+.ui-press { transition: transform var(--duration-fast) var(--ease-out); }
+.ui-press:active { transform: scale(0.98); }
+
+/* Entrance utilities. Apply only to elements that should visibly arrive. */
+.ui-fade-in { animation: ui-fade-in var(--duration-slow) var(--ease-out) both; }
+.ui-rise-in { animation: ui-rise-in var(--duration-slow) var(--ease-out) both; }
+.ui-scale-in { animation: ui-scale-in var(--duration-normal) var(--ease-spring) both; }
+
+/* Exit utilities. */
+.ui-fade-out { animation: ui-fade-out var(--duration-fast) var(--ease-in) both; }
+.ui-rise-out { animation: ui-rise-out var(--duration-fast) var(--ease-in) both; }
+
+/* Stagger: set --stagger-index on children (0, 1, 2 ...). */
+.ui-stagger > * { animation-delay: calc(var(--stagger-index, 0) * var(--stagger-step)); }
+
+@keyframes ui-fade-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes ui-fade-out { from { opacity: 1; } to { opacity: 0; } }
+@keyframes ui-rise-in {
+  from { opacity: 0; transform: translate3d(0, var(--motion-distance-md), 0); }
+  to { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+@keyframes ui-rise-out {
+  from { opacity: 1; transform: translate3d(0, 0, 0); }
+  to { opacity: 0; transform: translate3d(0, calc(var(--motion-distance-sm) * -1), 0); }
+}
+@keyframes ui-scale-in {
+  from { opacity: 0; transform: scale(0.96); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* Pause looping decoration when the tab is hidden. */
+.ui-loop { animation-play-state: running; }
+html[data-tab-hidden="true"] .ui-loop { animation-play-state: paused; }
+
+/* Reduced motion: remove big movement, shorten fades, keep essential feedback. */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .ui-loop, [data-motion="loop"] { animation: none !important; }
+  .ui-rise-in, .ui-rise-out, .ui-scale-in {
+    animation-name: ui-fade-in !important;
+    animation-duration: 160ms !important;
+    transform: none !important;
+  }
+  .ui-stagger > * { animation-delay: 0ms !important; }
+  .ui-press:active { transform: none !important; }
+  .ui-transition { transition-duration: 160ms !important; }
+}
+
+/* Optional: reduced transparency fallback for glass surfaces. */
+@media (prefers-reduced-transparency: reduce) {
+  .glass-surface, [data-glass] {
+    background: var(--surface-1, #0a0e18) !important;
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+  }
+}

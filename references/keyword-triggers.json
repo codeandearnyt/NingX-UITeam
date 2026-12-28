@@ -1,0 +1,616 @@
+{
+  "version": "1.0.0",
+  "description": "NingX-UITeam keyword trigger map. Canonical machine source for hooks/keyword-trigger.py and the generated keyword references. Made by Nitin Sharma.",
+  "baseline": {
+    "id": "ui-baseline",
+    "label": "UI build baseline",
+    "keywords": [
+      "website",
+      "web site",
+      "webpage",
+      "web page",
+      "landing page",
+      "web app",
+      "web application",
+      "frontend",
+      "front-end",
+      "ui",
+      "ux",
+      "ui/ux",
+      "user interface",
+      "web design",
+      "page design",
+      "component",
+      "components",
+      "dashboard",
+      "portfolio",
+      "pricing page",
+      "hero section",
+      "responsive",
+      "mobile design",
+      "design",
+      "css",
+      "tailwind",
+      "figma",
+      "theme",
+      "layout"
+    ],
+    "skills": [
+      "ui-ux-pro",
+      "frontend-design",
+      "design-taste-frontend"
+    ]
+  },
+  "skills": [
+    {
+      "id": "ui-ux-pro",
+      "name": "ui-ux-pro",
+      "path": "skills/ui-ux-pro/SKILL.md",
+      "layer": "core",
+      "title": "UI/UX Pro",
+      "keywords": [
+        "ui/ux",
+        "ui ux",
+        "design system",
+        "redesign",
+        "ui audit",
+        "ux audit",
+        "design audit",
+        "typography",
+        "font pairing",
+        "component states",
+        "ui review",
+        "ux review",
+        "design plan",
+        "design tokens",
+        "wcag",
+        "responsive design",
+        "visual design"
+      ]
+    },
+    {
+      "id": "frontend-design",
+      "name": "frontend-design",
+      "path": "skills/frontend-design/SKILL.md",
+      "layer": "core",
+      "title": "Frontend Design",
+      "keywords": [
+        "frontend design",
+        "art direction",
+        "visual identity",
+        "aesthetic direction",
+        "distinctive design",
+        "creative direction",
+        "design composition",
+        "page design"
+      ]
+    },
+    {
+      "id": "design-taste-frontend",
+      "name": "design-taste-frontend",
+      "path": "skills/design-taste-frontend/SKILL.md",
+      "layer": "core",
+      "title": "tasteskill: Anti-Slop Frontend Skill",
+      "keywords": [
+        "anti-slop",
+        "design taste",
+        "template look",
+        "generic design",
+        "ai slop",
+        "landing page",
+        "portfolio design",
+        "redesign",
+        "taste",
+        "premium landing",
+        "hero section",
+        "page redesign"
+      ]
+    },
+    {
+      "id": "glassmorphism",
+      "name": "glassmorphism",
+      "path": "skills/glassmorphism/SKILL.md",
+      "layer": "core",
+      "title": "Glassmorphism (Frosted & Liquid Glass)",
+      "keywords": [
+        "glassmorphism",
+        "glassmorphic",
+        "glass ui",
+        "glass-ui",
+        "glass card",
+        "glass panel",
+        "glass effect",
+        "frosted glass",
+        "liquid glass",
+        "apple glass",
+        "translucent ui",
+        "backdrop blur",
+        "backdrop-filter",
+        "glassmorphism website"
+      ]
+    },
+    {
+      "id": "color-motion",
+      "name": "color-motion",
+      "path": "skills/color-motion/SKILL.md",
+      "layer": "visual",
+      "title": "Color in Motion",
+      "keywords": [
+        "color palette",
+        "colour palette",
+        "oklch",
+        "gradient",
+        "color grading",
+        "color interpolation",
+        "muddy gradient",
+        "gamma",
+        "palette design",
+        "color transition"
+      ]
+    },
+    {
+      "id": "kinetic-typography",
+      "name": "kinetic-typography",
+      "path": "skills/kinetic-typography/SKILL.md",
+      "layer": "visual",
+      "title": "Typography in Motion",
+      "keywords": [
+        "kinetic typography",
+        "text reveal",
+        "split text",
+        "headline animation",
+        "character stagger",
+        "variable font weight",
+        "text on a path",
+        "animated title",
+        "title card"
+      ]
+    },
+    {
+      "id": "svg-animation",
+      "name": "svg-animation",
+      "path": "skills/svg-animation/SKILL.md",
+      "layer": "visual",
+      "title": "SVG Animation",
+      "keywords": [
+        "svg animation",
+        "animate svg",
+        "stroke-dashoffset",
+        "draw-on",
+        "path morph",
+        "motion path",
+        "animated icon",
+        "svg line"
+      ]
+    },
+    {
+      "id": "logo-animation",
+      "name": "logo-animation",
+      "path": "skills/logo-animation/SKILL.md",
+      "layer": "visual",
+      "title": "Logo Animation",
+      "keywords": [
+        "logo animation",
+        "logo intro",
+        "logo reveal",
+        "brand reveal",
+        "app splash",
+        "stinger",
+        "bumper",
+        "brand mark animation"
+      ]
+    },
+    {
+      "id": "isometric-animation",
+      "name": "isometric-animation",
+      "path": "skills/isometric-animation/SKILL.md",
+      "layer": "visual",
+      "title": "Isometric (2.5D) Animation",
+      "keywords": [
+        "isometric",
+        "isometric animation",
+        "2.5d",
+        "iso illustration",
+        "isometric scene"
+      ]
+    },
+    {
+      "id": "scroll-world",
+      "name": "scroll-world",
+      "path": "skills/scroll-world/SKILL.md",
+      "layer": "visual",
+      "title": "scroll-world",
+      "keywords": [
+        "scroll world",
+        "scroll-scrubbed",
+        "scroll scrubbed",
+        "scroll flythrough",
+        "camera fly",
+        "scroll experience",
+        "immersive scroll"
+      ]
+    },
+    {
+      "id": "60fps-animation",
+      "name": "60fps-animation",
+      "path": "skills/60fps-animation/SKILL.md",
+      "layer": "motion",
+      "title": "Performant Web Animation",
+      "keywords": [
+        "60fps",
+        "60 fps",
+        "60-fps",
+        "janky animation",
+        "janky scroll",
+        "choppy animation",
+        "layout thrashing",
+        "flip animation",
+        "animate width",
+        "animate height",
+        "animate box-shadow",
+        "high frame rate"
+      ]
+    },
+    {
+      "id": "accessible-animation",
+      "name": "accessible-animation",
+      "path": "skills/accessible-animation/SKILL.md",
+      "layer": "motion",
+      "title": "Accessible Animation (Reduced Motion, Tiered)",
+      "keywords": [
+        "prefers-reduced-motion",
+        "prefers reduced motion",
+        "reduced motion",
+        "accessible animation",
+        "motion sickness",
+        "vestibular",
+        "reduce motion",
+        "wcag 2.3.3"
+      ]
+    },
+    {
+      "id": "animation-principles",
+      "name": "animation-principles",
+      "path": "skills/animation-principles/SKILL.md",
+      "layer": "motion",
+      "title": "Motion Principles",
+      "keywords": [
+        "animation principles",
+        "easing",
+        "ease curve",
+        "animation timing",
+        "natural motion",
+        "animation feels stiff",
+        "floaty animation",
+        "overshoot",
+        "bounce animation",
+        "stagger animation",
+        "motion rhythm"
+      ]
+    },
+    {
+      "id": "micro-interaction",
+      "name": "micro-interaction",
+      "path": "skills/micro-interaction/SKILL.md",
+      "layer": "motion",
+      "title": "Micro-interactions (UI Motion)",
+      "keywords": [
+        "micro-interaction",
+        "microinteraction",
+        "micro interaction",
+        "hover effect",
+        "press effect",
+        "toggle animation",
+        "like button",
+        "toast animation",
+        "drawer animation",
+        "modal animation",
+        "shared element transition",
+        "tactile feedback"
+      ]
+    },
+    {
+      "id": "motion-framer",
+      "name": "motion-framer",
+      "path": "skills/motion-framer/SKILL.md",
+      "layer": "motion",
+      "title": "Motion & Framer Motion",
+      "keywords": [
+        "motion/react",
+        "framer motion",
+        "framer-motion",
+        "animatepresence",
+        "layoutid",
+        "usemotionvalue",
+        "motion components",
+        "variants animation",
+        "drag gesture"
+      ]
+    },
+    {
+      "id": "motion-background",
+      "name": "motion-background",
+      "path": "skills/motion-background/SKILL.md",
+      "layer": "motion",
+      "title": "Motion Background",
+      "keywords": [
+        "animated background",
+        "mesh gradient",
+        "aurora background",
+        "gradient background",
+        "shader background",
+        "particle background",
+        "constellation background",
+        "animated gradient"
+      ]
+    },
+    {
+      "id": "page-transition-animation",
+      "name": "page-transition-animation",
+      "path": "skills/page-transition-animation/SKILL.md",
+      "layer": "motion",
+      "title": "Page Transition Animation (Next.js App Router)",
+      "keywords": [
+        "page transition",
+        "route transition",
+        "view transitions",
+        "view transition api",
+        "page crossfade",
+        "animate route change",
+        "navigation animation"
+      ]
+    },
+    {
+      "id": "brand-motion-guidelines",
+      "name": "brand-motion-guidelines",
+      "path": "skills/brand-motion-guidelines/SKILL.md",
+      "layer": "motion",
+      "title": "Brand Motion Guidelines",
+      "keywords": [
+        "motion guidelines",
+        "motion system",
+        "brand motion",
+        "motion tokens",
+        "motion language",
+        "animation guidelines",
+        "motion design system",
+        "easing tokens"
+      ]
+    },
+    {
+      "id": "particle-system",
+      "name": "particle-system",
+      "path": "skills/particle-system/SKILL.md",
+      "layer": "motion",
+      "title": "Particle System",
+      "keywords": [
+        "particle system",
+        "particles",
+        "confetti",
+        "constellation",
+        "flow field",
+        "curl noise",
+        "gpu particles",
+        "particle emitter",
+        "sparkles"
+      ]
+    },
+    {
+      "id": "threejs-animation",
+      "name": "threejs-animation",
+      "path": "skills/threejs-animation/SKILL.md",
+      "layer": "3d",
+      "title": "Three.js Motion (3D / WebGL)",
+      "keywords": [
+        "three.js",
+        "threejs",
+        "three js",
+        "webgl scene",
+        "webgl background",
+        "3d hero",
+        "react three fiber",
+        "r3f",
+        "gltf animation",
+        "instancedmesh",
+        "3d web"
+      ]
+    },
+    {
+      "id": "shader-glsl",
+      "name": "shader-glsl",
+      "path": "skills/shader-glsl/SKILL.md",
+      "layer": "3d",
+      "title": "Shader / GLSL",
+      "keywords": [
+        "glsl",
+        "shader background",
+        "shader hero",
+        "fragment shader",
+        "vertex shader",
+        "shadertoy",
+        "raymarch",
+        "raymarching",
+        "noise shader",
+        "sdf",
+        "shader material",
+        "post-processing",
+        "chromatic aberration"
+      ]
+    },
+    {
+      "id": "gsap-core",
+      "name": "gsap-core",
+      "path": "skills/gsap-core/SKILL.md",
+      "layer": "gsap",
+      "title": "GSAP Core",
+      "keywords": [
+        "gsap",
+        "gsap.to",
+        "gsap.from",
+        "gsap.fromto",
+        "gsap.set",
+        "gsap timeline",
+        "greensock"
+      ]
+    },
+    {
+      "id": "gsap-frameworks",
+      "name": "gsap-frameworks",
+      "path": "skills/gsap-frameworks/SKILL.md",
+      "layer": "gsap",
+      "title": "GSAP with Vue, Svelte, and Other Frameworks",
+      "keywords": [
+        "gsap vue",
+        "gsap svelte",
+        "gsap react",
+        "gsap next",
+        "gsap matchmedia",
+        "gsap cleanup",
+        "usegsap"
+      ]
+    },
+    {
+      "id": "gsap-performance",
+      "name": "gsap-performance",
+      "path": "skills/gsap-performance/SKILL.md",
+      "layer": "gsap",
+      "title": "GSAP Performance",
+      "keywords": [
+        "gsap performance",
+        "gsap jank",
+        "gsap scroll performance",
+        "gsap lag",
+        "gsap will-change"
+      ]
+    },
+    {
+      "id": "gsap-plugins",
+      "name": "gsap-plugins",
+      "path": "skills/gsap-plugins/SKILL.md",
+      "layer": "gsap",
+      "title": "GSAP Plugins",
+      "keywords": [
+        "gsap plugin",
+        "scrolltoplugin",
+        "scroll smoother",
+        "flip plugin",
+        "draggable",
+        "inertiaplugin",
+        "observer plugin",
+        "splittext",
+        "drawsvg",
+        "morphsvg"
+      ]
+    },
+    {
+      "id": "gsap-react",
+      "name": "gsap-react",
+      "path": "skills/gsap-react/SKILL.md",
+      "layer": "gsap",
+      "title": "GSAP with React",
+      "keywords": [
+        "gsap react",
+        "usegsap",
+        "gsap usegsap",
+        "react gsap",
+        "gsap context react"
+      ]
+    },
+    {
+      "id": "gsap-scrolltrigger",
+      "name": "gsap-scrolltrigger",
+      "path": "skills/gsap-scrolltrigger/SKILL.md",
+      "layer": "gsap",
+      "title": "GSAP ScrollTrigger",
+      "keywords": [
+        "scrolltrigger",
+        "gsap scroll",
+        "gsap scrolltrigger",
+        "scroll scrub",
+        "pin animation",
+        "pinned scroll",
+        "sticky scroll animation"
+      ]
+    },
+    {
+      "id": "gsap-timeline",
+      "name": "gsap-timeline",
+      "path": "skills/gsap-timeline/SKILL.md",
+      "layer": "gsap",
+      "title": "GSAP Timeline",
+      "keywords": [
+        "gsap timeline",
+        "timeline animation",
+        "sequence animation",
+        "position parameter",
+        "gsap stagger"
+      ]
+    },
+    {
+      "id": "gsap-utils",
+      "name": "gsap-utils",
+      "path": "skills/gsap-utils/SKILL.md",
+      "layer": "gsap",
+      "title": "gsap.utils",
+      "keywords": [
+        "gsap utils",
+        "gsap clamp",
+        "maprange",
+        "gsap wrap",
+        "gsap quickto",
+        "gsap random",
+        "gsap snap"
+      ]
+    },
+    {
+      "id": "gsap-web",
+      "name": "gsap-web",
+      "path": "skills/gsap-web/SKILL.md",
+      "layer": "gsap",
+      "title": "GSAP for the Web",
+      "keywords": [
+        "gsap web",
+        "scroll animation",
+        "scrolltrigger",
+        "lenis",
+        "smooth scroll",
+        "horizontal scroll",
+        "scroll pin",
+        "scroll scrubbing",
+        "gsap scrolltrigger"
+      ]
+    },
+    {
+      "id": "web-artifacts-builder",
+      "name": "web-artifacts-builder",
+      "path": "skills/web-artifacts-builder/SKILL.md",
+      "layer": "product",
+      "title": "Web Artifacts Builder",
+      "keywords": [
+        "web artifact",
+        "html artifact",
+        "claude artifact",
+        "multi-component artifact",
+        "artifact builder",
+        "interactive artifact"
+      ]
+    },
+    {
+      "id": "vercel-react-native-skills",
+      "name": "vercel-react-native-skills",
+      "path": "skills/vercel-react-native-skills/SKILL.md",
+      "layer": "product",
+      "title": "React Native Skills",
+      "keywords": [
+        "react native",
+        "react-native",
+        "expo",
+        "mobile ui",
+        "native app",
+        "flatlist",
+        "react native performance",
+        "mobile interface"
+      ]
+    }
+  ]
+}

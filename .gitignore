@@ -1,0 +1,42 @@
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build output
+dist/
+build/
+.next/
+.nuxt/
+.output/
+coverage/
+.ui-ux-shots/
+
+# Local env and secrets - never commit
+.env
+.env.*
+.env*
+*.pem
+*.key
+tokens.txt
+
+# Logs
+*.log

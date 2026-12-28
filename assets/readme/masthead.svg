@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="NingX-UITeam - senior UI/UX design team">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#081326"/>
+      <stop offset=".55" stop-color="#04070f"/>
+      <stop offset="1" stop-color="#02040a"/>
+    </linearGradient>
+    <radialGradient id="a" cx=".14" cy=".16" r=".75">
+      <stop offset="0" stop-color="#0a84ff" stop-opacity=".42"/>
+      <stop offset=".6" stop-color="#0a84ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="b" cx=".9" cy=".85" r=".65">
+      <stop offset="0" stop-color="#bf5af2" stop-opacity=".3"/>
+      <stop offset=".7" stop-color="#bf5af2" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#64d2ff" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#64d2ff" stop-opacity=".65"/>
+      <stop offset="1" stop-color="#64d2ff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="28" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="28" fill="url(#a)"/>
+  <rect width="1200" height="300" rx="28" fill="url(#b)"/>
+  <rect x="28" y="28" width="1144" height="244" rx="20" fill="none" stroke="#fff" stroke-opacity=".14"/>
+  <circle cx="112" cy="150" r="46" fill="#fff" fill-opacity=".06" stroke="#fff" stroke-opacity=".28" stroke-width="2"/>
+  <path d="M96 172V128h9l11 16V128h9v44h-9l-11-16v16z" fill="#64d2ff"/>
+  <text x="184" y="143" font-family="Sora, Segoe UI, Arial, sans-serif" font-size="58" font-weight="800" fill="#f5f7ff" letter-spacing="-1.5">NingX-UITeam</text>
+  <text x="186" y="188" font-family="Manrope, Segoe UI, Arial, sans-serif" font-size="22" fill="#a7acc0">Senior UI/UX design team for AI coding harnesses</text>
+  <text x="186" y="230" font-family="JetBrains Mono, Consolas, monospace" font-size="14" fill="#64d2ff" letter-spacing="2.4">32 SKILLS · 12 ROLES · 10 RULES · 8 HARNESSES</text>
+  <rect x="780" y="48" width="370" height="1" fill="url(#line)"/>
+  <rect x="780" y="252" width="370" height="1" fill="url(#line)"/>
+  <text x="1110" y="270" text-anchor="end" font-family="JetBrains Mono, Consolas, monospace" font-size="12" fill="#7d8196">MADE BY NITIN SHARMA</text>
+</svg>

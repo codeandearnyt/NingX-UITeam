@@ -1,0 +1,43 @@
+{
+  "name": "ningx-uiteam",
+  "version": "1.0.0",
+  "description": "NingX-UITeam - Senior UI/UX Design Team for AI coding harnesses. 32 UI, visual, motion, 3D and product-builder skills, 12 roles, 10 rule files, per-IDE adapters, keyword triggers that load the right skill from the prompt, and a write-time UI guard. Made by Nitin Sharma.",
+  "author": {
+    "name": "Nitin Sharma"
+  },
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": [
+    "ui",
+    "ux",
+    "design",
+    "typography",
+    "color",
+    "layout",
+    "motion",
+    "accessibility",
+    "performance",
+    "glassmorphism",
+    "threejs",
+    "gsap",
+    "frontend",
+    "agent-team",
+    "claude-code"
+  ],
+  "userConfig": {
+    "hooks_enabled": {
+      "type": "boolean",
+      "title": "Enable NingX-UITeam hooks",
+      "description": "Run keyword-trigger, session-brief and ui-guard hooks. ui-guard blocks hard design-law violations.",
+      "default": true
+    },
+    "hook_profile": {
+      "type": "string",
+      "title": "Guard profile",
+      "description": "minimal checks the ten non-negotiables; standard adds anti-slop and common state checks; strict adds token/asset hygiene checks.",
+      "default": "standard"
+    }
+  },
+  "repository": "https://github.com/codeandearnyt/NingX-UITeam",
+  "homepage": "https://github.com/codeandearnyt/NingX-UITeam/blob/main/USE.md",
+  "icon": "./assets/icon.png"
+}
